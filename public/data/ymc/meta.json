@@ -1,0 +1,11 @@
+{
+  "version": "0.1",
+  "origin": {
+    "lon": 54.605463,
+    "lat": 24.46997,
+    "elev_m": 3.327,
+    "source": "lon/lat：bacinger/f1-circuits circuits/ae-2009.geojson LineString 第一个坐标点（MIT）；elev_m：Copernicus GLO-30 DSM 经建筑/赛道掩膜调和插值与平滑后在该点的正高（EGM2008，米）"
+  },
+  "crs": "local ENU meters, x=east y=north z=up",
+  "generated_at": "2026-11-22T08:10:18+00:00"
+}

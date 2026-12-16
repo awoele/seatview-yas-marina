@@ -1,0 +1,2628 @@
+{
+ "YMC-NORTH": [
+  {
+   "id": "N-00",
+   "front_edge": {
+    "from": [
+     -91.8,
+     863.89
+    ],
+    "to": [
+     -82.74,
+     888.79
+    ]
+   },
+   "rows": 8,
+   "first_row_z_m": 3.054,
+   "first_row_setback_m": 1.0,
+   "row_depth_m": 0.85,
+   "row_rise_m": 0.45,
+   "facing_azimuth_deg": 110.0,
+   "tier": "一层看台",
+   "ground_z_m": 2.199,
+   "seat_numbering": "从赛道看向看台自左向右（面向赛道时 1 号座在右侧）",
+   "sources": [
+    {
+     "field": "id/rows",
+     "source": "GPDestinations 2026 看台分区评测 https://gpdestinations.com/tickets-abu-dhabi-f1-grand-prix/ & Oversteer48 2026-10 座位平面与实拍指南 https://oversteer48.com/north-grandstand-abu-dhabi-yas-marina/：L1 为 N-00..N-13（8 排 A–H），L2 为 N-14..N-23（4 排 A–D），L3 为 N-24..N-33（4 排 A–D）",
+     "confidence": "照片校正"
+    },
+    {
+     "field": "roof.height_m",
+     "source": "OpenStreetMap building=grandstand way/168411369（© OpenStreetMap contributors, ODbL） 标签 building:levels=4, height=27（27 m）",
+     "confidence": "照片校正"
+    },
+    {
+     "field": "first_row_z_m/row_rise_m",
+     "source": "GPDestinations 指出首排标高较高可越过大部分围网，取 L1 3.4 m、L2 9.6 m、L3 14.4 m（参数估算）",
+     "confidence": "参数估算"
+    }
+   ]
+  },
+  {
+   "id": "N-01",
+   "front_edge": {
+    "from": [
+     -81.33,
+     892.67
+    ],
+    "to": [
+     -72.26,
+     917.57
+    ]
+   },
+   "rows": 8,
+   "first_row_z_m": 3.215,
+   "first_row_setback_m": 1.0,
+   "row_depth_m": 0.85,
+   "row_rise_m": 0.45,
+   "facing_azimuth_deg": 110.0,
+   "tier": "一层看台",
+   "ground_z_m": 2.36,
+   "seat_numbering": "从赛道看向看台自左向右（面向赛道时 1 号座在右侧）",
+   "sources": [
+    {
+     "field": "id/rows",
+     "source": "GPDestinations 2026 看台分区评测 https://gpdestinations.com/tickets-abu-dhabi-f1-grand-prix/ & Oversteer48 2026-10 座位平面与实拍指南 https://oversteer48.com/north-grandstand-abu-dhabi-yas-marina/：L1 为 N-00..N-13（8 排 A–H），L2 为 N-14..N-23（4 排 A–D），L3 为 N-24..N-33（4 排 A–D）",
+     "confidence": "照片校正"
+    },
+    {
+     "field": "roof.height_m",
+     "source": "OpenStreetMap building=grandstand way/168411369（© OpenStreetMap contributors, ODbL） 标签 building:levels=4, height=27（27 m）",
+     "confidence": "照片校正"
+    },
+    {
+     "field": "first_row_z_m/row_rise_m",
+     "source": "GPDestinations 指出首排标高较高可越过大部分围网，取 L1 3.4 m、L2 9.6 m、L3 14.4 m（参数估算）",
+     "confidence": "参数估算"
+    }
+   ]
+  },
+  {
+   "id": "N-02",
+   "front_edge": {
+    "from": [
+     -70.85,
+     921.45
+    ],
+    "to": [
+     -61.78,
+     946.35
+    ]
+   },
+   "rows": 8,
+   "first_row_z_m": 3.384,
+   "first_row_setback_m": 1.0,
+   "row_depth_m": 0.85,
+   "row_rise_m": 0.45,
+   "facing_azimuth_deg": 110.0,
+   "tier": "一层看台",
+   "ground_z_m": 2.529,
+   "seat_numbering": "从赛道看向看台自左向右（面向赛道时 1 号座在右侧）",
+   "sources": [
+    {
+     "field": "id/rows",
+     "source": "GPDestinations 2026 看台分区评测 https://gpdestinations.com/tickets-abu-dhabi-f1-grand-prix/ & Oversteer48 2026-10 座位平面与实拍指南 https://oversteer48.com/north-grandstand-abu-dhabi-yas-marina/：L1 为 N-00..N-13（8 排 A–H），L2 为 N-14..N-23（4 排 A–D），L3 为 N-24..N-33（4 排 A–D）",
+     "confidence": "照片校正"
+    },
+    {
+     "field": "roof.height_m",
+     "source": "OpenStreetMap building=grandstand way/168411369（© OpenStreetMap contributors, ODbL） 标签 building:levels=4, height=27（27 m）",
+     "confidence": "照片校正"
+    },
+    {
+     "field": "first_row_z_m/row_rise_m",
+     "source": "GPDestinations 指出首排标高较高可越过大部分围网，取 L1 3.4 m、L2 9.6 m、L3 14.4 m（参数估算）",
+     "confidence": "参数估算"
+    }
+   ]
+  },
+  {
+   "id": "N-03",
+   "front_edge": {
+    "from": [
+     -60.37,
+     950.22
+    ],
+    "to": [
+     -51.31,
+     975.13
+    ]
+   },
+   "rows": 8,
+   "first_row_z_m": 3.508,
+   "first_row_setback_m": 1.0,
+   "row_depth_m": 0.85,
+   "row_rise_m": 0.45,
+   "facing_azimuth_deg": 110.0,
+   "tier": "一层看台",
+   "ground_z_m": 2.653,
+   "seat_numbering": "从赛道看向看台自左向右（面向赛道时 1 号座在右侧）",
+   "sources": [
+    {
+     "field": "id/rows",
+     "source": "GPDestinations 2026 看台分区评测 https://gpdestinations.com/tickets-abu-dhabi-f1-grand-prix/ & Oversteer48 2026-10 座位平面与实拍指南 https://oversteer48.com/north-grandstand-abu-dhabi-yas-marina/：L1 为 N-00..N-13（8 排 A–H），L2 为 N-14..N-23（4 排 A–D），L3 为 N-24..N-33（4 排 A–D）",
+     "confidence": "照片校正"
+    },
+    {
+     "field": "roof.height_m",
+     "source": "OpenStreetMap building=grandstand way/168411369（© OpenStreetMap contributors, ODbL） 标签 building:levels=4, height=27（27 m）",
+     "confidence": "照片校正"
+    },
+    {
+     "field": "first_row_z_m/row_rise_m",
+     "source": "GPDestinations 指出首排标高较高可越过大部分围网，取 L1 3.4 m、L2 9.6 m、L3 14.4 m（参数估算）",
+     "confidence": "参数估算"
+    }
+   ]
+  },
+  {
+   "id": "N-04",
+   "front_edge": {
+    "from": [
+     -49.9,
+     979.0
+    ],
+    "to": [
+     -40.83,
+     1003.9
+    ]
+   },
+   "rows": 8,
+   "first_row_z_m": 3.806,
+   "first_row_setback_m": 1.0,
+   "row_depth_m": 0.85,
+   "row_rise_m": 0.45,
+   "facing_azimuth_deg": 110.0,
+   "tier": "一层看台",
+   "ground_z_m": 2.951,
+   "seat_numbering": "从赛道看向看台自左向右（面向赛道时 1 号座在右侧）",
+   "sources": [
+    {
+     "field": "id/rows",
+     "source": "GPDestinations 2026 看台分区评测 https://gpdestinations.com/tickets-abu-dhabi-f1-grand-prix/ & Oversteer48 2026-10 座位平面与实拍指南 https://oversteer48.com/north-grandstand-abu-dhabi-yas-marina/：L1 为 N-00..N-13（8 排 A–H），L2 为 N-14..N-23（4 排 A–D），L3 为 N-24..N-33（4 排 A–D）",
+     "confidence": "照片校正"
+    },
+    {
+     "field": "roof.height_m",
+     "source": "OpenStreetMap building=grandstand way/168411369（© OpenStreetMap contributors, ODbL） 标签 building:levels=4, height=27（27 m）",
+     "confidence": "照片校正"
+    },
+    {
+     "field": "first_row_z_m/row_rise_m",
+     "source": "GPDestinations 指出首排标高较高可越过大部分围网，取 L1 3.4 m、L2 9.6 m、L3 14.4 m（参数估算）",
+     "confidence": "参数估算"
+    }
+   ]
+  },
+  {
+   "id": "N-05",
+   "front_edge": {
+    "from": [
+     -39.04,
+     1007.61
+    ],
+    "to": [
+     -25.37,
+     1029.73
+    ]
+   },
+   "rows": 8,
+   "first_row_z_m": 4.031,
+   "first_row_setback_m": 1.0,
+   "row_depth_m": 0.85,
+   "row_rise_m": 0.45,
+   "facing_azimuth_deg": 121.7,
+   "tier": "一层看台",
+   "ground_z_m": 3.176,
+   "seat_numbering": "从赛道看向看台自左向右（面向赛道时 1 号座在右侧）",
+   "sources": [
+    {
+     "field": "id/rows",
+     "source": "GPDestinations 2026 看台分区评测 https://gpdestinations.com/tickets-abu-dhabi-f1-grand-prix/ & Oversteer48 2026-10 座位平面与实拍指南 https://oversteer48.com/north-grandstand-abu-dhabi-yas-marina/：L1 为 N-00..N-13（8 排 A–H），L2 为 N-14..N-23（4 排 A–D），L3 为 N-24..N-33（4 排 A–D）",
+     "confidence": "照片校正"
+    },
+    {
+     "field": "roof.height_m",
+     "source": "OpenStreetMap building=grandstand way/168411369（© OpenStreetMap contributors, ODbL） 标签 building:levels=4, height=27（27 m）",
+     "confidence": "照片校正"
+    },
+    {
+     "field": "first_row_z_m/row_rise_m",
+     "source": "GPDestinations 指出首排标高较高可越过大部分围网，取 L1 3.4 m、L2 9.6 m、L3 14.4 m（参数估算）",
+     "confidence": "参数估算"
+    }
+   ]
+  },
+  {
+   "id": "N-06",
+   "front_edge": {
+    "from": [
+     -22.25,
+     1032.08
+    ],
+    "to": [
+     2.26,
+     1039.1
+    ]
+   },
+   "rows": 8,
+   "first_row_z_m": 4.049,
+   "first_row_setback_m": 1.0,
+   "row_depth_m": 0.85,
+   "row_rise_m": 0.45,
+   "facing_azimuth_deg": 164.0,
+   "tier": "一层看台",
+   "ground_z_m": 3.194,
+   "seat_numbering": "从赛道看向看台自左向右（面向赛道时 1 号座在右侧）",
+   "sources": [
+    {
+     "field": "id/rows",
+     "source": "GPDestinations 2026 看台分区评测 https://gpdestinations.com/tickets-abu-dhabi-f1-grand-prix/ & Oversteer48 2026-10 座位平面与实拍指南 https://oversteer48.com/north-grandstand-abu-dhabi-yas-marina/：L1 为 N-00..N-13（8 排 A–H），L2 为 N-14..N-23（4 排 A–D），L3 为 N-24..N-33（4 排 A–D）",
+     "confidence": "照片校正"
+    },
+    {
+     "field": "roof.height_m",
+     "source": "OpenStreetMap building=grandstand way/168411369（© OpenStreetMap contributors, ODbL） 标签 building:levels=4, height=27（27 m）",
+     "confidence": "照片校正"
+    },
+    {
+     "field": "first_row_z_m/row_rise_m",
+     "source": "GPDestinations 指出首排标高较高可越过大部分围网，取 L1 3.4 m、L2 9.6 m、L3 14.4 m（参数估算）",
+     "confidence": "参数估算"
+    }
+   ]
+  },
+  {
+   "id": "N-07",
+   "front_edge": {
+    "from": [
+     6.05,
+     1038.59
+    ],
+    "to": [
+     27.75,
+     1025.18
+    ]
+   },
+   "rows": 8,
+   "first_row_z_m": 4.038,
+   "first_row_setback_m": 1.0,
+   "row_depth_m": 0.85,
+   "row_rise_m": 0.45,
+   "facing_azimuth_deg": 211.7,
+   "tier": "一层看台",
+   "ground_z_m": 3.183,
+   "seat_numbering": "从赛道看向看台自左向右（面向赛道时 1 号座在右侧）",
+   "sources": [
+    {
+     "field": "id/rows",
+     "source": "GPDestinations 2026 看台分区评测 https://gpdestinations.com/tickets-abu-dhabi-f1-grand-prix/ & Oversteer48 2026-10 座位平面与实拍指南 https://oversteer48.com/north-grandstand-abu-dhabi-yas-marina/：L1 为 N-00..N-13（8 排 A–H），L2 为 N-14..N-23（4 排 A–D），L3 为 N-24..N-33（4 排 A–D）",
+     "confidence": "照片校正"
+    },
+    {
+     "field": "roof.height_m",
+     "source": "OpenStreetMap building=grandstand way/168411369（© OpenStreetMap contributors, ODbL） 标签 building:levels=4, height=27（27 m）",
+     "confidence": "照片校正"
+    },
+    {
+     "field": "first_row_z_m/row_rise_m",
+     "source": "GPDestinations 指出首排标高较高可越过大部分围网，取 L1 3.4 m、L2 9.6 m、L3 14.4 m（参数估算）",
+     "confidence": "参数估算"
+    }
+   ]
+  },
+  {
+   "id": "N-08",
+   "front_edge": {
+    "from": [
+     30.13,
+     1021.99
+    ],
+    "to": [
+     37.51,
+     997.06
+    ]
+   },
+   "rows": 8,
+   "first_row_z_m": 3.883,
+   "first_row_setback_m": 1.0,
+   "row_depth_m": 0.85,
+   "row_rise_m": 0.45,
+   "facing_azimuth_deg": 253.5,
+   "tier": "一层看台",
+   "ground_z_m": 3.028,
+   "seat_numbering": "从赛道看向看台自左向右（面向赛道时 1 号座在右侧）",
+   "sources": [
+    {
+     "field": "id/rows",
+     "source": "GPDestinations 2026 看台分区评测 https://gpdestinations.com/tickets-abu-dhabi-f1-grand-prix/ & Oversteer48 2026-10 座位平面与实拍指南 https://oversteer48.com/north-grandstand-abu-dhabi-yas-marina/：L1 为 N-00..N-13（8 排 A–H），L2 为 N-14..N-23（4 排 A–D），L3 为 N-24..N-33（4 排 A–D）",
+     "confidence": "照片校正"
+    },
+    {
+     "field": "roof.height_m",
+     "source": "OpenStreetMap building=grandstand way/168411369（© OpenStreetMap contributors, ODbL） 标签 building:levels=4, height=27（27 m）",
+     "confidence": "照片校正"
+    },
+    {
+     "field": "first_row_z_m/row_rise_m",
+     "source": "GPDestinations 指出首排标高较高可越过大部分围网，取 L1 3.4 m、L2 9.6 m、L3 14.4 m（参数估算）",
+     "confidence": "参数估算"
+    }
+   ]
+  },
+  {
+   "id": "N-09",
+   "front_edge": {
+    "from": [
+     38.39,
+     992.91
+    ],
+    "to": [
+     41.73,
+     966.62
+    ]
+   },
+   "rows": 8,
+   "first_row_z_m": 3.415,
+   "first_row_setback_m": 1.0,
+   "row_depth_m": 0.85,
+   "row_rise_m": 0.45,
+   "facing_azimuth_deg": 262.8,
+   "tier": "一层看台",
+   "ground_z_m": 2.56,
+   "seat_numbering": "从赛道看向看台自左向右（面向赛道时 1 号座在右侧）",
+   "sources": [
+    {
+     "field": "id/rows",
+     "source": "GPDestinations 2026 看台分区评测 https://gpdestinations.com/tickets-abu-dhabi-f1-grand-prix/ & Oversteer48 2026-10 座位平面与实拍指南 https://oversteer48.com/north-grandstand-abu-dhabi-yas-marina/：L1 为 N-00..N-13（8 排 A–H），L2 为 N-14..N-23（4 排 A–D），L3 为 N-24..N-33（4 排 A–D）",
+     "confidence": "照片校正"
+    },
+    {
+     "field": "roof.height_m",
+     "source": "OpenStreetMap building=grandstand way/168411369（© OpenStreetMap contributors, ODbL） 标签 building:levels=4, height=27（27 m）",
+     "confidence": "照片校正"
+    },
+    {
+     "field": "first_row_z_m/row_rise_m",
+     "source": "GPDestinations 指出首排标高较高可越过大部分围网，取 L1 3.4 m、L2 9.6 m、L3 14.4 m（参数估算）",
+     "confidence": "参数估算"
+    }
+   ]
+  },
+  {
+   "id": "N-10",
+   "front_edge": {
+    "from": [
+     42.25,
+     962.53
+    ],
+    "to": [
+     45.6,
+     936.24
+    ]
+   },
+   "rows": 8,
+   "first_row_z_m": 3.3,
+   "first_row_setback_m": 1.0,
+   "row_depth_m": 0.85,
+   "row_rise_m": 0.45,
+   "facing_azimuth_deg": 262.7,
+   "tier": "一层看台",
+   "ground_z_m": 2.445,
+   "seat_numbering": "从赛道看向看台自左向右（面向赛道时 1 号座在右侧）",
+   "sources": [
+    {
+     "field": "id/rows",
+     "source": "GPDestinations 2026 看台分区评测 https://gpdestinations.com/tickets-abu-dhabi-f1-grand-prix/ & Oversteer48 2026-10 座位平面与实拍指南 https://oversteer48.com/north-grandstand-abu-dhabi-yas-marina/：L1 为 N-00..N-13（8 排 A–H），L2 为 N-14..N-23（4 排 A–D），L3 为 N-24..N-33（4 排 A–D）",
+     "confidence": "照片校正"
+    },
+    {
+     "field": "roof.height_m",
+     "source": "OpenStreetMap building=grandstand way/168411369（© OpenStreetMap contributors, ODbL） 标签 building:levels=4, height=27（27 m）",
+     "confidence": "照片校正"
+    },
+    {
+     "field": "first_row_z_m/row_rise_m",
+     "source": "GPDestinations 指出首排标高较高可越过大部分围网，取 L1 3.4 m、L2 9.6 m、L3 14.4 m（参数估算）",
+     "confidence": "参数估算"
+    }
+   ]
+  },
+  {
+   "id": "N-11",
+   "front_edge": {
+    "from": [
+     46.12,
+     932.15
+    ],
+    "to": [
+     49.47,
+     905.86
+    ]
+   },
+   "rows": 8,
+   "first_row_z_m": 3.204,
+   "first_row_setback_m": 1.0,
+   "row_depth_m": 0.85,
+   "row_rise_m": 0.45,
+   "facing_azimuth_deg": 262.7,
+   "tier": "一层看台",
+   "ground_z_m": 2.349,
+   "seat_numbering": "从赛道看向看台自左向右（面向赛道时 1 号座在右侧）",
+   "sources": [
+    {
+     "field": "id/rows",
+     "source": "GPDestinations 2026 看台分区评测 https://gpdestinations.com/tickets-abu-dhabi-f1-grand-prix/ & Oversteer48 2026-10 座位平面与实拍指南 https://oversteer48.com/north-grandstand-abu-dhabi-yas-marina/：L1 为 N-00..N-13（8 排 A–H），L2 为 N-14..N-23（4 排 A–D），L3 为 N-24..N-33（4 排 A–D）",
+     "confidence": "照片校正"
+    },
+    {
+     "field": "roof.height_m",
+     "source": "OpenStreetMap building=grandstand way/168411369（© OpenStreetMap contributors, ODbL） 标签 building:levels=4, height=27（27 m）",
+     "confidence": "照片校正"
+    },
+    {
+     "field": "first_row_z_m/row_rise_m",
+     "source": "GPDestinations 指出首排标高较高可越过大部分围网，取 L1 3.4 m、L2 9.6 m、L3 14.4 m（参数估算）",
+     "confidence": "参数估算"
+    }
+   ]
+  },
+  {
+   "id": "N-12",
+   "front_edge": {
+    "from": [
+     49.99,
+     901.77
+    ],
+    "to": [
+     53.35,
+     875.48
+    ]
+   },
+   "rows": 8,
+   "first_row_z_m": 3.031,
+   "first_row_setback_m": 1.0,
+   "row_depth_m": 0.85,
+   "row_rise_m": 0.45,
+   "facing_azimuth_deg": 262.7,
+   "tier": "一层看台",
+   "ground_z_m": 2.176,
+   "seat_numbering": "从赛道看向看台自左向右（面向赛道时 1 号座在右侧）",
+   "sources": [
+    {
+     "field": "id/rows",
+     "source": "GPDestinations 2026 看台分区评测 https://gpdestinations.com/tickets-abu-dhabi-f1-grand-prix/ & Oversteer48 2026-10 座位平面与实拍指南 https://oversteer48.com/north-grandstand-abu-dhabi-yas-marina/：L1 为 N-00..N-13（8 排 A–H），L2 为 N-14..N-23（4 排 A–D），L3 为 N-24..N-33（4 排 A–D）",
+     "confidence": "照片校正"
+    },
+    {
+     "field": "roof.height_m",
+     "source": "OpenStreetMap building=grandstand way/168411369（© OpenStreetMap contributors, ODbL） 标签 building:levels=4, height=27（27 m）",
+     "confidence": "照片校正"
+    },
+    {
+     "field": "first_row_z_m/row_rise_m",
+     "source": "GPDestinations 指出首排标高较高可越过大部分围网，取 L1 3.4 m、L2 9.6 m、L3 14.4 m（参数估算）",
+     "confidence": "参数估算"
+    }
+   ]
+  },
+  {
+   "id": "N-13",
+   "front_edge": {
+    "from": [
+     54.02,
+     871.29
+    ],
+    "to": [
+     58.92,
+     845.76
+    ]
+   },
+   "rows": 8,
+   "first_row_z_m": 2.834,
+   "first_row_setback_m": 1.0,
+   "row_depth_m": 0.85,
+   "row_rise_m": 0.45,
+   "facing_azimuth_deg": 259.1,
+   "tier": "一层看台",
+   "ground_z_m": 1.979,
+   "seat_numbering": "从赛道看向看台自左向右（面向赛道时 1 号座在右侧）",
+   "sources": [
+    {
+     "field": "id/rows",
+     "source": "GPDestinations 2026 看台分区评测 https://gpdestinations.com/tickets-abu-dhabi-f1-grand-prix/ & Oversteer48 2026-10 座位平面与实拍指南 https://oversteer48.com/north-grandstand-abu-dhabi-yas-marina/：L1 为 N-00..N-13（8 排 A–H），L2 为 N-14..N-23（4 排 A–D），L3 为 N-24..N-33（4 排 A–D）",
+     "confidence": "照片校正"
+    },
+    {
+     "field": "roof.height_m",
+     "source": "OpenStreetMap building=grandstand way/168411369（© OpenStreetMap contributors, ODbL） 标签 building:levels=4, height=27（27 m）",
+     "confidence": "照片校正"
+    },
+    {
+     "field": "first_row_z_m/row_rise_m",
+     "source": "GPDestinations 指出首排标高较高可越过大部分围网，取 L1 3.4 m、L2 9.6 m、L3 14.4 m（参数估算）",
+     "confidence": "参数估算"
+    }
+   ]
+  },
+  {
+   "id": "N-14",
+   "front_edge": {
+    "from": [
+     -91.16,
+     865.65
+    ],
+    "to": [
+     -79.19,
+     898.54
+    ]
+   },
+   "rows": 4,
+   "first_row_z_m": 9.283,
+   "first_row_setback_m": 9.2,
+   "row_depth_m": 0.9,
+   "row_rise_m": 0.48,
+   "facing_azimuth_deg": 110.0,
+   "tier": "二层看台（Yas Suite）",
+   "ground_z_m": 2.228,
+   "seat_numbering": "从赛道看向看台自左向右（面向赛道时 1 号座在右侧）",
+   "sources": [
+    {
+     "field": "id/rows",
+     "source": "GPDestinations 2026 看台分区评测 https://gpdestinations.com/tickets-abu-dhabi-f1-grand-prix/ & Oversteer48 2026-10 座位平面与实拍指南 https://oversteer48.com/north-grandstand-abu-dhabi-yas-marina/：L1 为 N-00..N-13（8 排 A–H），L2 为 N-14..N-23（4 排 A–D），L3 为 N-24..N-33（4 排 A–D）",
+     "confidence": "照片校正"
+    },
+    {
+     "field": "roof.height_m",
+     "source": "OpenStreetMap building=grandstand way/168411369（© OpenStreetMap contributors, ODbL） 标签 building:levels=4, height=27（27 m）",
+     "confidence": "照片校正"
+    },
+    {
+     "field": "first_row_z_m/row_rise_m",
+     "source": "GPDestinations 指出首排标高较高可越过大部分围网，取 L1 3.4 m、L2 9.6 m、L3 14.4 m（参数估算）",
+     "confidence": "参数估算"
+    }
+   ]
+  },
+  {
+   "id": "N-15",
+   "front_edge": {
+    "from": [
+     -76.49,
+     905.94
+    ],
+    "to": [
+     -64.52,
+     938.83
+    ]
+   },
+   "rows": 4,
+   "first_row_z_m": 9.517,
+   "first_row_setback_m": 9.2,
+   "row_depth_m": 0.9,
+   "row_rise_m": 0.48,
+   "facing_azimuth_deg": 110.0,
+   "tier": "二层看台（Yas Suite）",
+   "ground_z_m": 2.462,
+   "seat_numbering": "从赛道看向看台自左向右（面向赛道时 1 号座在右侧）",
+   "sources": [
+    {
+     "field": "id/rows",
+     "source": "GPDestinations 2026 看台分区评测 https://gpdestinations.com/tickets-abu-dhabi-f1-grand-prix/ & Oversteer48 2026-10 座位平面与实拍指南 https://oversteer48.com/north-grandstand-abu-dhabi-yas-marina/：L1 为 N-00..N-13（8 排 A–H），L2 为 N-14..N-23（4 排 A–D），L3 为 N-24..N-33（4 排 A–D）",
+     "confidence": "照片校正"
+    },
+    {
+     "field": "roof.height_m",
+     "source": "OpenStreetMap building=grandstand way/168411369（© OpenStreetMap contributors, ODbL） 标签 building:levels=4, height=27（27 m）",
+     "confidence": "照片校正"
+    },
+    {
+     "field": "first_row_z_m/row_rise_m",
+     "source": "GPDestinations 指出首排标高较高可越过大部分围网，取 L1 3.4 m、L2 9.6 m、L3 14.4 m（参数估算）",
+     "confidence": "参数估算"
+    }
+   ]
+  },
+  {
+   "id": "N-16",
+   "front_edge": {
+    "from": [
+     -61.83,
+     946.23
+    ],
+    "to": [
+     -49.86,
+     979.12
+    ]
+   },
+   "rows": 4,
+   "first_row_z_m": 9.708,
+   "first_row_setback_m": 9.2,
+   "row_depth_m": 0.9,
+   "row_rise_m": 0.48,
+   "facing_azimuth_deg": 110.0,
+   "tier": "二层看台（Yas Suite）",
+   "ground_z_m": 2.653,
+   "seat_numbering": "从赛道看向看台自左向右（面向赛道时 1 号座在右侧）",
+   "sources": [
+    {
+     "field": "id/rows",
+     "source": "GPDestinations 2026 看台分区评测 https://gpdestinations.com/tickets-abu-dhabi-f1-grand-prix/ & Oversteer48 2026-10 座位平面与实拍指南 https://oversteer48.com/north-grandstand-abu-dhabi-yas-marina/：L1 为 N-00..N-13（8 排 A–H），L2 为 N-14..N-23（4 排 A–D），L3 为 N-24..N-33（4 排 A–D）",
+     "confidence": "照片校正"
+    },
+    {
+     "field": "roof.height_m",
+     "source": "OpenStreetMap building=grandstand way/168411369（© OpenStreetMap contributors, ODbL） 标签 building:levels=4, height=27（27 m）",
+     "confidence": "照片校正"
+    },
+    {
+     "field": "first_row_z_m/row_rise_m",
+     "source": "GPDestinations 指出首排标高较高可越过大部分围网，取 L1 3.4 m、L2 9.6 m、L3 14.4 m（参数估算）",
+     "confidence": "参数估算"
+    }
+   ]
+  },
+  {
+   "id": "N-17",
+   "front_edge": {
+    "from": [
+     -47.06,
+     986.43
+    ],
+    "to": [
+     -33.97,
+     1018.89
+    ]
+   },
+   "rows": 4,
+   "first_row_z_m": 10.133,
+   "first_row_setback_m": 9.2,
+   "row_depth_m": 0.9,
+   "row_rise_m": 0.48,
+   "facing_azimuth_deg": 112.0,
+   "tier": "二层看台（Yas Suite）",
+   "ground_z_m": 3.078,
+   "seat_numbering": "从赛道看向看台自左向右（面向赛道时 1 号座在右侧）",
+   "sources": [
+    {
+     "field": "id/rows",
+     "source": "GPDestinations 2026 看台分区评测 https://gpdestinations.com/tickets-abu-dhabi-f1-grand-prix/ & Oversteer48 2026-10 座位平面与实拍指南 https://oversteer48.com/north-grandstand-abu-dhabi-yas-marina/：L1 为 N-00..N-13（8 排 A–H），L2 为 N-14..N-23（4 排 A–D），L3 为 N-24..N-33（4 排 A–D）",
+     "confidence": "照片校正"
+    },
+    {
+     "field": "roof.height_m",
+     "source": "OpenStreetMap building=grandstand way/168411369（© OpenStreetMap contributors, ODbL） 标签 building:levels=4, height=27（27 m）",
+     "confidence": "照片校正"
+    },
+    {
+     "field": "first_row_z_m/row_rise_m",
+     "source": "GPDestinations 指出首排标高较高可越过大部分围网，取 L1 3.4 m、L2 9.6 m、L3 14.4 m（参数估算）",
+     "confidence": "参数估算"
+    }
+   ]
+  },
+  {
+   "id": "N-18",
+   "front_edge": {
+    "from": [
+     -29.29,
+     1024.0
+    ],
+    "to": [
+     1.06,
+     1038.17
+    ]
+   },
+   "rows": 4,
+   "first_row_z_m": 10.248,
+   "first_row_setback_m": 9.2,
+   "row_depth_m": 0.9,
+   "row_rise_m": 0.48,
+   "facing_azimuth_deg": 155.0,
+   "tier": "二层看台（Yas Suite）",
+   "ground_z_m": 3.193,
+   "seat_numbering": "从赛道看向看台自左向右（面向赛道时 1 号座在右侧）",
+   "sources": [
+    {
+     "field": "id/rows",
+     "source": "GPDestinations 2026 看台分区评测 https://gpdestinations.com/tickets-abu-dhabi-f1-grand-prix/ & Oversteer48 2026-10 座位平面与实拍指南 https://oversteer48.com/north-grandstand-abu-dhabi-yas-marina/：L1 为 N-00..N-13（8 排 A–H），L2 为 N-14..N-23（4 排 A–D），L3 为 N-24..N-33（4 排 A–D）",
+     "confidence": "照片校正"
+    },
+    {
+     "field": "roof.height_m",
+     "source": "OpenStreetMap building=grandstand way/168411369（© OpenStreetMap contributors, ODbL） 标签 building:levels=4, height=27（27 m）",
+     "confidence": "照片校正"
+    },
+    {
+     "field": "first_row_z_m/row_rise_m",
+     "source": "GPDestinations 指出首排标高较高可越过大部分围网，取 L1 3.4 m、L2 9.6 m、L3 14.4 m（参数估算）",
+     "confidence": "参数估算"
+    }
+   ]
+  },
+  {
+   "id": "N-19",
+   "front_edge": {
+    "from": [
+     7.03,
+     1037.25
+    ],
+    "to": [
+     31.72,
+     1015.34
+    ]
+   },
+   "rows": 4,
+   "first_row_z_m": 10.228,
+   "first_row_setback_m": 9.2,
+   "row_depth_m": 0.9,
+   "row_rise_m": 0.48,
+   "facing_azimuth_deg": 221.6,
+   "tier": "二层看台（Yas Suite）",
+   "ground_z_m": 3.173,
+   "seat_numbering": "从赛道看向看台自左向右（面向赛道时 1 号座在右侧）",
+   "sources": [
+    {
+     "field": "id/rows",
+     "source": "GPDestinations 2026 看台分区评测 https://gpdestinations.com/tickets-abu-dhabi-f1-grand-prix/ & Oversteer48 2026-10 座位平面与实拍指南 https://oversteer48.com/north-grandstand-abu-dhabi-yas-marina/：L1 为 N-00..N-13（8 排 A–H），L2 为 N-14..N-23（4 排 A–D），L3 为 N-24..N-33（4 排 A–D）",
+     "confidence": "照片校正"
+    },
+    {
+     "field": "roof.height_m",
+     "source": "OpenStreetMap building=grandstand way/168411369（© OpenStreetMap contributors, ODbL） 标签 building:levels=4, height=27（27 m）",
+     "confidence": "照片校正"
+    },
+    {
+     "field": "first_row_z_m/row_rise_m",
+     "source": "GPDestinations 指出首排标高较高可越过大部分围网，取 L1 3.4 m、L2 9.6 m、L3 14.4 m（参数估算）",
+     "confidence": "参数估算"
+    }
+   ]
+  },
+  {
+   "id": "N-20",
+   "front_edge": {
+    "from": [
+     35.07,
+     1009.06
+    ],
+    "to": [
+     40.6,
+     974.5
+    ]
+   },
+   "rows": 4,
+   "first_row_z_m": 9.791,
+   "first_row_setback_m": 9.2,
+   "row_depth_m": 0.9,
+   "row_rise_m": 0.48,
+   "facing_azimuth_deg": 260.9,
+   "tier": "二层看台（Yas Suite）",
+   "ground_z_m": 2.736,
+   "seat_numbering": "从赛道看向看台自左向右（面向赛道时 1 号座在右侧）",
+   "sources": [
+    {
+     "field": "id/rows",
+     "source": "GPDestinations 2026 看台分区评测 https://gpdestinations.com/tickets-abu-dhabi-f1-grand-prix/ & Oversteer48 2026-10 座位平面与实拍指南 https://oversteer48.com/north-grandstand-abu-dhabi-yas-marina/：L1 为 N-00..N-13（8 排 A–H），L2 为 N-14..N-23（4 排 A–D），L3 为 N-24..N-33（4 排 A–D）",
+     "confidence": "照片校正"
+    },
+    {
+     "field": "roof.height_m",
+     "source": "OpenStreetMap building=grandstand way/168411369（© OpenStreetMap contributors, ODbL） 标签 building:levels=4, height=27（27 m）",
+     "confidence": "照片校正"
+    },
+    {
+     "field": "first_row_z_m/row_rise_m",
+     "source": "GPDestinations 指出首排标高较高可越过大部分围网，取 L1 3.4 m、L2 9.6 m、L3 14.4 m（参数估算）",
+     "confidence": "参数估算"
+    }
+   ]
+  },
+  {
+   "id": "N-21",
+   "front_edge": {
+    "from": [
+     41.71,
+     966.74
+    ],
+    "to": [
+     46.14,
+     932.02
+    ]
+   },
+   "rows": 4,
+   "first_row_z_m": 9.5,
+   "first_row_setback_m": 9.2,
+   "row_depth_m": 0.9,
+   "row_rise_m": 0.48,
+   "facing_azimuth_deg": 262.7,
+   "tier": "二层看台（Yas Suite）",
+   "ground_z_m": 2.445,
+   "seat_numbering": "从赛道看向看台自左向右（面向赛道时 1 号座在右侧）",
+   "sources": [
+    {
+     "field": "id/rows",
+     "source": "GPDestinations 2026 看台分区评测 https://gpdestinations.com/tickets-abu-dhabi-f1-grand-prix/ & Oversteer48 2026-10 座位平面与实拍指南 https://oversteer48.com/north-grandstand-abu-dhabi-yas-marina/：L1 为 N-00..N-13（8 排 A–H），L2 为 N-14..N-23（4 排 A–D），L3 为 N-24..N-33（4 排 A–D）",
+     "confidence": "照片校正"
+    },
+    {
+     "field": "roof.height_m",
+     "source": "OpenStreetMap building=grandstand way/168411369（© OpenStreetMap contributors, ODbL） 标签 building:levels=4, height=27（27 m）",
+     "confidence": "照片校正"
+    },
+    {
+     "field": "first_row_z_m/row_rise_m",
+     "source": "GPDestinations 指出首排标高较高可越过大部分围网，取 L1 3.4 m、L2 9.6 m、L3 14.4 m（参数估算）",
+     "confidence": "参数估算"
+    }
+   ]
+  },
+  {
+   "id": "N-22",
+   "front_edge": {
+    "from": [
+     47.13,
+     924.21
+    ],
+    "to": [
+     51.56,
+     889.49
+    ]
+   },
+   "rows": 4,
+   "first_row_z_m": 9.341,
+   "first_row_setback_m": 9.2,
+   "row_depth_m": 0.9,
+   "row_rise_m": 0.48,
+   "facing_azimuth_deg": 262.7,
+   "tier": "二层看台（Yas Suite）",
+   "ground_z_m": 2.286,
+   "seat_numbering": "从赛道看向看台自左向右（面向赛道时 1 号座在右侧）",
+   "sources": [
+    {
+     "field": "id/rows",
+     "source": "GPDestinations 2026 看台分区评测 https://gpdestinations.com/tickets-abu-dhabi-f1-grand-prix/ & Oversteer48 2026-10 座位平面与实拍指南 https://oversteer48.com/north-grandstand-abu-dhabi-yas-marina/：L1 为 N-00..N-13（8 排 A–H），L2 为 N-14..N-23（4 排 A–D），L3 为 N-24..N-33（4 排 A–D）",
+     "confidence": "照片校正"
+    },
+    {
+     "field": "roof.height_m",
+     "source": "OpenStreetMap building=grandstand way/168411369（© OpenStreetMap contributors, ODbL） 标签 building:levels=4, height=27（27 m）",
+     "confidence": "照片校正"
+    },
+    {
+     "field": "first_row_z_m/row_rise_m",
+     "source": "GPDestinations 指出首排标高较高可越过大部分围网，取 L1 3.4 m、L2 9.6 m、L3 14.4 m（参数估算）",
+     "confidence": "参数估算"
+    }
+   ]
+  },
+  {
+   "id": "N-23",
+   "front_edge": {
+    "from": [
+     52.71,
+     881.85
+    ],
+    "to": [
+     58.69,
+     847.36
+    ]
+   },
+   "rows": 4,
+   "first_row_z_m": 9.072,
+   "first_row_setback_m": 9.2,
+   "row_depth_m": 0.9,
+   "row_rise_m": 0.48,
+   "facing_azimuth_deg": 260.2,
+   "tier": "二层看台（Yas Suite）",
+   "ground_z_m": 2.017,
+   "seat_numbering": "从赛道看向看台自左向右（面向赛道时 1 号座在右侧）",
+   "sources": [
+    {
+     "field": "id/rows",
+     "source": "GPDestinations 2026 看台分区评测 https://gpdestinations.com/tickets-abu-dhabi-f1-grand-prix/ & Oversteer48 2026-10 座位平面与实拍指南 https://oversteer48.com/north-grandstand-abu-dhabi-yas-marina/：L1 为 N-00..N-13（8 排 A–H），L2 为 N-14..N-23（4 排 A–D），L3 为 N-24..N-33（4 排 A–D）",
+     "confidence": "照片校正"
+    },
+    {
+     "field": "roof.height_m",
+     "source": "OpenStreetMap building=grandstand way/168411369（© OpenStreetMap contributors, ODbL） 标签 building:levels=4, height=27（27 m）",
+     "confidence": "照片校正"
+    },
+    {
+     "field": "first_row_z_m/row_rise_m",
+     "source": "GPDestinations 指出首排标高较高可越过大部分围网，取 L1 3.4 m、L2 9.6 m、L3 14.4 m（参数估算）",
+     "confidence": "参数估算"
+    }
+   ]
+  },
+  {
+   "id": "N-24",
+   "front_edge": {
+    "from": [
+     -91.16,
+     865.65
+    ],
+    "to": [
+     -79.19,
+     898.54
+    ]
+   },
+   "rows": 4,
+   "first_row_z_m": 14.083,
+   "first_row_setback_m": 14.2,
+   "row_depth_m": 0.9,
+   "row_rise_m": 0.48,
+   "facing_azimuth_deg": 110.0,
+   "tier": "三层看台（Premium Suite）",
+   "ground_z_m": 2.228,
+   "seat_numbering": "从赛道看向看台自左向右（面向赛道时 1 号座在右侧）",
+   "sources": [
+    {
+     "field": "id/rows",
+     "source": "GPDestinations 2026 看台分区评测 https://gpdestinations.com/tickets-abu-dhabi-f1-grand-prix/ & Oversteer48 2026-10 座位平面与实拍指南 https://oversteer48.com/north-grandstand-abu-dhabi-yas-marina/：L1 为 N-00..N-13（8 排 A–H），L2 为 N-14..N-23（4 排 A–D），L3 为 N-24..N-33（4 排 A–D）",
+     "confidence": "照片校正"
+    },
+    {
+     "field": "roof.height_m",
+     "source": "OpenStreetMap building=grandstand way/168411369（© OpenStreetMap contributors, ODbL） 标签 building:levels=4, height=27（27 m）",
+     "confidence": "照片校正"
+    },
+    {
+     "field": "first_row_z_m/row_rise_m",
+     "source": "GPDestinations 指出首排标高较高可越过大部分围网，取 L1 3.4 m、L2 9.6 m、L3 14.4 m（参数估算）",
+     "confidence": "参数估算"
+    }
+   ]
+  },
+  {
+   "id": "N-25",
+   "front_edge": {
+    "from": [
+     -76.49,
+     905.94
+    ],
+    "to": [
+     -64.52,
+     938.83
+    ]
+   },
+   "rows": 4,
+   "first_row_z_m": 14.317,
+   "first_row_setback_m": 14.2,
+   "row_depth_m": 0.9,
+   "row_rise_m": 0.48,
+   "facing_azimuth_deg": 110.0,
+   "tier": "三层看台（Premium Suite）",
+   "ground_z_m": 2.462,
+   "seat_numbering": "从赛道看向看台自左向右（面向赛道时 1 号座在右侧）",
+   "sources": [
+    {
+     "field": "id/rows",
+     "source": "GPDestinations 2026 看台分区评测 https://gpdestinations.com/tickets-abu-dhabi-f1-grand-prix/ & Oversteer48 2026-10 座位平面与实拍指南 https://oversteer48.com/north-grandstand-abu-dhabi-yas-marina/：L1 为 N-00..N-13（8 排 A–H），L2 为 N-14..N-23（4 排 A–D），L3 为 N-24..N-33（4 排 A–D）",
+     "confidence": "照片校正"
+    },
+    {
+     "field": "roof.height_m",
+     "source": "OpenStreetMap building=grandstand way/168411369（© OpenStreetMap contributors, ODbL） 标签 building:levels=4, height=27（27 m）",
+     "confidence": "照片校正"
+    },
+    {
+     "field": "first_row_z_m/row_rise_m",
+     "source": "GPDestinations 指出首排标高较高可越过大部分围网，取 L1 3.4 m、L2 9.6 m、L3 14.4 m（参数估算）",
+     "confidence": "参数估算"
+    }
+   ]
+  },
+  {
+   "id": "N-26",
+   "front_edge": {
+    "from": [
+     -61.83,
+     946.23
+    ],
+    "to": [
+     -49.86,
+     979.12
+    ]
+   },
+   "rows": 4,
+   "first_row_z_m": 14.508,
+   "first_row_setback_m": 14.2,
+   "row_depth_m": 0.9,
+   "row_rise_m": 0.48,
+   "facing_azimuth_deg": 110.0,
+   "tier": "三层看台（Premium Suite）",
+   "ground_z_m": 2.653,
+   "seat_numbering": "从赛道看向看台自左向右（面向赛道时 1 号座在右侧）",
+   "sources": [
+    {
+     "field": "id/rows",
+     "source": "GPDestinations 2026 看台分区评测 https://gpdestinations.com/tickets-abu-dhabi-f1-grand-prix/ & Oversteer48 2026-10 座位平面与实拍指南 https://oversteer48.com/north-grandstand-abu-dhabi-yas-marina/：L1 为 N-00..N-13（8 排 A–H），L2 为 N-14..N-23（4 排 A–D），L3 为 N-24..N-33（4 排 A–D）",
+     "confidence": "照片校正"
+    },
+    {
+     "field": "roof.height_m",
+     "source": "OpenStreetMap building=grandstand way/168411369（© OpenStreetMap contributors, ODbL） 标签 building:levels=4, height=27（27 m）",
+     "confidence": "照片校正"
+    },
+    {
+     "field": "first_row_z_m/row_rise_m",
+     "source": "GPDestinations 指出首排标高较高可越过大部分围网，取 L1 3.4 m、L2 9.6 m、L3 14.4 m（参数估算）",
+     "confidence": "参数估算"
+    }
+   ]
+  },
+  {
+   "id": "N-27",
+   "front_edge": {
+    "from": [
+     -47.06,
+     986.43
+    ],
+    "to": [
+     -33.97,
+     1018.89
+    ]
+   },
+   "rows": 4,
+   "first_row_z_m": 14.933,
+   "first_row_setback_m": 14.2,
+   "row_depth_m": 0.9,
+   "row_rise_m": 0.48,
+   "facing_azimuth_deg": 112.0,
+   "tier": "三层看台（Premium Suite）",
+   "ground_z_m": 3.078,
+   "seat_numbering": "从赛道看向看台自左向右（面向赛道时 1 号座在右侧）",
+   "sources": [
+    {
+     "field": "id/rows",
+     "source": "GPDestinations 2026 看台分区评测 https://gpdestinations.com/tickets-abu-dhabi-f1-grand-prix/ & Oversteer48 2026-10 座位平面与实拍指南 https://oversteer48.com/north-grandstand-abu-dhabi-yas-marina/：L1 为 N-00..N-13（8 排 A–H），L2 为 N-14..N-23（4 排 A–D），L3 为 N-24..N-33（4 排 A–D）",
+     "confidence": "照片校正"
+    },
+    {
+     "field": "roof.height_m",
+     "source": "OpenStreetMap building=grandstand way/168411369（© OpenStreetMap contributors, ODbL） 标签 building:levels=4, height=27（27 m）",
+     "confidence": "照片校正"
+    },
+    {
+     "field": "first_row_z_m/row_rise_m",
+     "source": "GPDestinations 指出首排标高较高可越过大部分围网，取 L1 3.4 m、L2 9.6 m、L3 14.4 m（参数估算）",
+     "confidence": "参数估算"
+    }
+   ]
+  },
+  {
+   "id": "N-28",
+   "front_edge": {
+    "from": [
+     -29.29,
+     1024.0
+    ],
+    "to": [
+     1.06,
+     1038.17
+    ]
+   },
+   "rows": 4,
+   "first_row_z_m": 15.048,
+   "first_row_setback_m": 14.2,
+   "row_depth_m": 0.9,
+   "row_rise_m": 0.48,
+   "facing_azimuth_deg": 155.0,
+   "tier": "三层看台（Premium Suite）",
+   "ground_z_m": 3.193,
+   "seat_numbering": "从赛道看向看台自左向右（面向赛道时 1 号座在右侧）",
+   "sources": [
+    {
+     "field": "id/rows",
+     "source": "GPDestinations 2026 看台分区评测 https://gpdestinations.com/tickets-abu-dhabi-f1-grand-prix/ & Oversteer48 2026-10 座位平面与实拍指南 https://oversteer48.com/north-grandstand-abu-dhabi-yas-marina/：L1 为 N-00..N-13（8 排 A–H），L2 为 N-14..N-23（4 排 A–D），L3 为 N-24..N-33（4 排 A–D）",
+     "confidence": "照片校正"
+    },
+    {
+     "field": "roof.height_m",
+     "source": "OpenStreetMap building=grandstand way/168411369（© OpenStreetMap contributors, ODbL） 标签 building:levels=4, height=27（27 m）",
+     "confidence": "照片校正"
+    },
+    {
+     "field": "first_row_z_m/row_rise_m",
+     "source": "GPDestinations 指出首排标高较高可越过大部分围网，取 L1 3.4 m、L2 9.6 m、L3 14.4 m（参数估算）",
+     "confidence": "参数估算"
+    }
+   ]
+  },
+  {
+   "id": "N-29",
+   "front_edge": {
+    "from": [
+     7.03,
+     1037.25
+    ],
+    "to": [
+     31.72,
+     1015.34
+    ]
+   },
+   "rows": 4,
+   "first_row_z_m": 15.028,
+   "first_row_setback_m": 14.2,
+   "row_depth_m": 0.9,
+   "row_rise_m": 0.48,
+   "facing_azimuth_deg": 221.6,
+   "tier": "三层看台（Premium Suite）",
+   "ground_z_m": 3.173,
+   "seat_numbering": "从赛道看向看台自左向右（面向赛道时 1 号座在右侧）",
+   "sources": [
+    {
+     "field": "id/rows",
+     "source": "GPDestinations 2026 看台分区评测 https://gpdestinations.com/tickets-abu-dhabi-f1-grand-prix/ & Oversteer48 2026-10 座位平面与实拍指南 https://oversteer48.com/north-grandstand-abu-dhabi-yas-marina/：L1 为 N-00..N-13（8 排 A–H），L2 为 N-14..N-23（4 排 A–D），L3 为 N-24..N-33（4 排 A–D）",
+     "confidence": "照片校正"
+    },
+    {
+     "field": "roof.height_m",
+     "source": "OpenStreetMap building=grandstand way/168411369（© OpenStreetMap contributors, ODbL） 标签 building:levels=4, height=27（27 m）",
+     "confidence": "照片校正"
+    },
+    {
+     "field": "first_row_z_m/row_rise_m",
+     "source": "GPDestinations 指出首排标高较高可越过大部分围网，取 L1 3.4 m、L2 9.6 m、L3 14.4 m（参数估算）",
+     "confidence": "参数估算"
+    }
+   ]
+  },
+  {
+   "id": "N-30",
+   "front_edge": {
+    "from": [
+     35.07,
+     1009.06
+    ],
+    "to": [
+     40.6,
+     974.5
+    ]
+   },
+   "rows": 4,
+   "first_row_z_m": 14.591,
+   "first_row_setback_m": 14.2,
+   "row_depth_m": 0.9,
+   "row_rise_m": 0.48,
+   "facing_azimuth_deg": 260.9,
+   "tier": "三层看台（Premium Suite）",
+   "ground_z_m": 2.736,
+   "seat_numbering": "从赛道看向看台自左向右（面向赛道时 1 号座在右侧）",
+   "sources": [
+    {
+     "field": "id/rows",
+     "source": "GPDestinations 2026 看台分区评测 https://gpdestinations.com/tickets-abu-dhabi-f1-grand-prix/ & Oversteer48 2026-10 座位平面与实拍指南 https://oversteer48.com/north-grandstand-abu-dhabi-yas-marina/：L1 为 N-00..N-13（8 排 A–H），L2 为 N-14..N-23（4 排 A–D），L3 为 N-24..N-33（4 排 A–D）",
+     "confidence": "照片校正"
+    },
+    {
+     "field": "roof.height_m",
+     "source": "OpenStreetMap building=grandstand way/168411369（© OpenStreetMap contributors, ODbL） 标签 building:levels=4, height=27（27 m）",
+     "confidence": "照片校正"
+    },
+    {
+     "field": "first_row_z_m/row_rise_m",
+     "source": "GPDestinations 指出首排标高较高可越过大部分围网，取 L1 3.4 m、L2 9.6 m、L3 14.4 m（参数估算）",
+     "confidence": "参数估算"
+    }
+   ]
+  },
+  {
+   "id": "N-31",
+   "front_edge": {
+    "from": [
+     41.71,
+     966.74
+    ],
+    "to": [
+     46.14,
+     932.02
+    ]
+   },
+   "rows": 4,
+   "first_row_z_m": 14.3,
+   "first_row_setback_m": 14.2,
+   "row_depth_m": 0.9,
+   "row_rise_m": 0.48,
+   "facing_azimuth_deg": 262.7,
+   "tier": "三层看台（Premium Suite）",
+   "ground_z_m": 2.445,
+   "seat_numbering": "从赛道看向看台自左向右（面向赛道时 1 号座在右侧）",
+   "sources": [
+    {
+     "field": "id/rows",
+     "source": "GPDestinations 2026 看台分区评测 https://gpdestinations.com/tickets-abu-dhabi-f1-grand-prix/ & Oversteer48 2026-10 座位平面与实拍指南 https://oversteer48.com/north-grandstand-abu-dhabi-yas-marina/：L1 为 N-00..N-13（8 排 A–H），L2 为 N-14..N-23（4 排 A–D），L3 为 N-24..N-33（4 排 A–D）",
+     "confidence": "照片校正"
+    },
+    {
+     "field": "roof.height_m",
+     "source": "OpenStreetMap building=grandstand way/168411369（© OpenStreetMap contributors, ODbL） 标签 building:levels=4, height=27（27 m）",
+     "confidence": "照片校正"
+    },
+    {
+     "field": "first_row_z_m/row_rise_m",
+     "source": "GPDestinations 指出首排标高较高可越过大部分围网，取 L1 3.4 m、L2 9.6 m、L3 14.4 m（参数估算）",
+     "confidence": "参数估算"
+    }
+   ]
+  },
+  {
+   "id": "N-32",
+   "front_edge": {
+    "from": [
+     47.13,
+     924.21
+    ],
+    "to": [
+     51.56,
+     889.49
+    ]
+   },
+   "rows": 4,
+   "first_row_z_m": 14.141,
+   "first_row_setback_m": 14.2,
+   "row_depth_m": 0.9,
+   "row_rise_m": 0.48,
+   "facing_azimuth_deg": 262.7,
+   "tier": "三层看台（Premium Suite）",
+   "ground_z_m": 2.286,
+   "seat_numbering": "从赛道看向看台自左向右（面向赛道时 1 号座在右侧）",
+   "sources": [
+    {
+     "field": "id/rows",
+     "source": "GPDestinations 2026 看台分区评测 https://gpdestinations.com/tickets-abu-dhabi-f1-grand-prix/ & Oversteer48 2026-10 座位平面与实拍指南 https://oversteer48.com/north-grandstand-abu-dhabi-yas-marina/：L1 为 N-00..N-13（8 排 A–H），L2 为 N-14..N-23（4 排 A–D），L3 为 N-24..N-33（4 排 A–D）",
+     "confidence": "照片校正"
+    },
+    {
+     "field": "roof.height_m",
+     "source": "OpenStreetMap building=grandstand way/168411369（© OpenStreetMap contributors, ODbL） 标签 building:levels=4, height=27（27 m）",
+     "confidence": "照片校正"
+    },
+    {
+     "field": "first_row_z_m/row_rise_m",
+     "source": "GPDestinations 指出首排标高较高可越过大部分围网，取 L1 3.4 m、L2 9.6 m、L3 14.4 m（参数估算）",
+     "confidence": "参数估算"
+    }
+   ]
+  },
+  {
+   "id": "N-33",
+   "front_edge": {
+    "from": [
+     52.71,
+     881.85
+    ],
+    "to": [
+     58.69,
+     847.36
+    ]
+   },
+   "rows": 4,
+   "first_row_z_m": 13.872,
+   "first_row_setback_m": 14.2,
+   "row_depth_m": 0.9,
+   "row_rise_m": 0.48,
+   "facing_azimuth_deg": 260.2,
+   "tier": "三层看台（Premium Suite）",
+   "ground_z_m": 2.017,
+   "seat_numbering": "从赛道看向看台自左向右（面向赛道时 1 号座在右侧）",
+   "sources": [
+    {
+     "field": "id/rows",
+     "source": "GPDestinations 2026 看台分区评测 https://gpdestinations.com/tickets-abu-dhabi-f1-grand-prix/ & Oversteer48 2026-10 座位平面与实拍指南 https://oversteer48.com/north-grandstand-abu-dhabi-yas-marina/：L1 为 N-00..N-13（8 排 A–H），L2 为 N-14..N-23（4 排 A–D），L3 为 N-24..N-33（4 排 A–D）",
+     "confidence": "照片校正"
+    },
+    {
+     "field": "roof.height_m",
+     "source": "OpenStreetMap building=grandstand way/168411369（© OpenStreetMap contributors, ODbL） 标签 building:levels=4, height=27（27 m）",
+     "confidence": "照片校正"
+    },
+    {
+     "field": "first_row_z_m/row_rise_m",
+     "source": "GPDestinations 指出首排标高较高可越过大部分围网，取 L1 3.4 m、L2 9.6 m、L3 14.4 m（参数估算）",
+     "confidence": "参数估算"
+    }
+   ]
+  }
+ ],
+ "YMC-WEST": [
+  {
+   "id": "W-00",
+   "front_edge": {
+    "from": [
+     -347.73,
+     -239.29
+    ],
+    "to": [
+     -371.33,
+     -226.17
+    ]
+   },
+   "rows": 8,
+   "first_row_z_m": 3.987,
+   "first_row_setback_m": 1.0,
+   "row_depth_m": 0.85,
+   "row_rise_m": 0.45,
+   "facing_azimuth_deg": 29.1,
+   "tier": "一层南翼（朝向长直道）",
+   "ground_z_m": 2.501,
+   "seat_numbering": "从赛道看向看台自左向右（面向赛道时 1 号座在右侧）",
+   "sources": [
+    {
+     "field": "id/rows",
+     "source": "GPDestinations 2026 看台分区评测 https://gpdestinations.com/tickets-abu-dhabi-f1-grand-prix/abu-dhabi-grand-prix-west-grandstand-review/：L1 为 W-00..W-08（8 排 A–H；W-00..02 朝北，W-03..08 朝东，W-02 与 W-03 间为 T6 缓冲区通道），L2 为 W-09..W-15（4 排 A–D），L3 为 W-16..W-22（4 排 A–D）",
+     "confidence": "照片校正"
+    },
+    {
+     "field": "first_row_z_m/row_rise_m",
+     "source": "三层永久看台，L2/L3 跨越 T6 缓冲区上方；标高按 L1 3.2 m、L2 10.0 m、L3 14.8 m 估算（待核实）",
+     "confidence": "参数估算"
+    }
+   ]
+  },
+  {
+   "id": "W-01",
+   "front_edge": {
+    "from": [
+     -375.26,
+     -223.98
+    ],
+    "to": [
+     -398.86,
+     -210.86
+    ]
+   },
+   "rows": 8,
+   "first_row_z_m": 3.876,
+   "first_row_setback_m": 1.0,
+   "row_depth_m": 0.85,
+   "row_rise_m": 0.45,
+   "facing_azimuth_deg": 29.1,
+   "tier": "一层南翼（朝向长直道）",
+   "ground_z_m": 2.39,
+   "seat_numbering": "从赛道看向看台自左向右（面向赛道时 1 号座在右侧）",
+   "sources": [
+    {
+     "field": "id/rows",
+     "source": "GPDestinations 2026 看台分区评测 https://gpdestinations.com/tickets-abu-dhabi-f1-grand-prix/abu-dhabi-grand-prix-west-grandstand-review/：L1 为 W-00..W-08（8 排 A–H；W-00..02 朝北，W-03..08 朝东，W-02 与 W-03 间为 T6 缓冲区通道），L2 为 W-09..W-15（4 排 A–D），L3 为 W-16..W-22（4 排 A–D）",
+     "confidence": "照片校正"
+    },
+    {
+     "field": "first_row_z_m/row_rise_m",
+     "source": "三层永久看台，L2/L3 跨越 T6 缓冲区上方；标高按 L1 3.2 m、L2 10.0 m、L3 14.8 m 估算（待核实）",
+     "confidence": "参数估算"
+    }
+   ]
+  },
+  {
+   "id": "W-02",
+   "front_edge": {
+    "from": [
+     -402.79,
+     -208.65
+    ],
+    "to": [
+     -426.32,
+     -195.4
+    ]
+   },
+   "rows": 8,
+   "first_row_z_m": 3.657,
+   "first_row_setback_m": 1.0,
+   "row_depth_m": 0.85,
+   "row_rise_m": 0.45,
+   "facing_azimuth_deg": 29.4,
+   "tier": "一层南翼（朝向长直道）",
+   "ground_z_m": 2.171,
+   "seat_numbering": "从赛道看向看台自左向右（面向赛道时 1 号座在右侧）",
+   "sources": [
+    {
+     "field": "id/rows",
+     "source": "GPDestinations 2026 看台分区评测 https://gpdestinations.com/tickets-abu-dhabi-f1-grand-prix/abu-dhabi-grand-prix-west-grandstand-review/：L1 为 W-00..W-08（8 排 A–H；W-00..02 朝北，W-03..08 朝东，W-02 与 W-03 间为 T6 缓冲区通道），L2 为 W-09..W-15（4 排 A–D），L3 为 W-16..W-22（4 排 A–D）",
+     "confidence": "照片校正"
+    },
+    {
+     "field": "first_row_z_m/row_rise_m",
+     "source": "三层永久看台，L2/L3 跨越 T6 缓冲区上方；标高按 L1 3.2 m、L2 10.0 m、L3 14.8 m 估算（待核实）",
+     "confidence": "参数估算"
+    }
+   ]
+  },
+  {
+   "id": "W-03",
+   "front_edge": {
+    "from": [
+     -435.45,
+     -171.26
+    ],
+    "to": [
+     -426.31,
+     -145.85
+    ]
+   },
+   "rows": 8,
+   "first_row_z_m": 3.511,
+   "first_row_setback_m": 1.0,
+   "row_depth_m": 0.85,
+   "row_rise_m": 0.45,
+   "facing_azimuth_deg": 109.8,
+   "tier": "一层东向翼（T6 重刹区）",
+   "ground_z_m": 2.025,
+   "seat_numbering": "从赛道看向看台自左向右（面向赛道时 1 号座在右侧）",
+   "sources": [
+    {
+     "field": "id/rows",
+     "source": "GPDestinations 2026 看台分区评测 https://gpdestinations.com/tickets-abu-dhabi-f1-grand-prix/abu-dhabi-grand-prix-west-grandstand-review/：L1 为 W-00..W-08（8 排 A–H；W-00..02 朝北，W-03..08 朝东，W-02 与 W-03 间为 T6 缓冲区通道），L2 为 W-09..W-15（4 排 A–D），L3 为 W-16..W-22（4 排 A–D）",
+     "confidence": "照片校正"
+    },
+    {
+     "field": "first_row_z_m/row_rise_m",
+     "source": "三层永久看台，L2/L3 跨越 T6 缓冲区上方；标高按 L1 3.2 m、L2 10.0 m、L3 14.8 m 估算（待核实）",
+     "confidence": "参数估算"
+    }
+   ]
+  },
+  {
+   "id": "W-04",
+   "front_edge": {
+    "from": [
+     -425.01,
+     -142.24
+    ],
+    "to": [
+     -415.87,
+     -116.83
+    ]
+   },
+   "rows": 8,
+   "first_row_z_m": 3.247,
+   "first_row_setback_m": 1.0,
+   "row_depth_m": 0.85,
+   "row_rise_m": 0.45,
+   "facing_azimuth_deg": 109.8,
+   "tier": "一层东向翼（T6 重刹区）",
+   "ground_z_m": 1.761,
+   "seat_numbering": "从赛道看向看台自左向右（面向赛道时 1 号座在右侧）",
+   "sources": [
+    {
+     "field": "id/rows",
+     "source": "GPDestinations 2026 看台分区评测 https://gpdestinations.com/tickets-abu-dhabi-f1-grand-prix/abu-dhabi-grand-prix-west-grandstand-review/：L1 为 W-00..W-08（8 排 A–H；W-00..02 朝北，W-03..08 朝东，W-02 与 W-03 间为 T6 缓冲区通道），L2 为 W-09..W-15（4 排 A–D），L3 为 W-16..W-22（4 排 A–D）",
+     "confidence": "照片校正"
+    },
+    {
+     "field": "first_row_z_m/row_rise_m",
+     "source": "三层永久看台，L2/L3 跨越 T6 缓冲区上方；标高按 L1 3.2 m、L2 10.0 m、L3 14.8 m 估算（待核实）",
+     "confidence": "参数估算"
+    }
+   ]
+  },
+  {
+   "id": "W-05",
+   "front_edge": {
+    "from": [
+     -414.57,
+     -113.22
+    ],
+    "to": [
+     -405.43,
+     -87.81
+    ]
+   },
+   "rows": 8,
+   "first_row_z_m": 3.154,
+   "first_row_setback_m": 1.0,
+   "row_depth_m": 0.85,
+   "row_rise_m": 0.45,
+   "facing_azimuth_deg": 109.8,
+   "tier": "一层东向翼（T6 重刹区）",
+   "ground_z_m": 1.668,
+   "seat_numbering": "从赛道看向看台自左向右（面向赛道时 1 号座在右侧）",
+   "sources": [
+    {
+     "field": "id/rows",
+     "source": "GPDestinations 2026 看台分区评测 https://gpdestinations.com/tickets-abu-dhabi-f1-grand-prix/abu-dhabi-grand-prix-west-grandstand-review/：L1 为 W-00..W-08（8 排 A–H；W-00..02 朝北，W-03..08 朝东，W-02 与 W-03 间为 T6 缓冲区通道），L2 为 W-09..W-15（4 排 A–D），L3 为 W-16..W-22（4 排 A–D）",
+     "confidence": "照片校正"
+    },
+    {
+     "field": "first_row_z_m/row_rise_m",
+     "source": "三层永久看台，L2/L3 跨越 T6 缓冲区上方；标高按 L1 3.2 m、L2 10.0 m、L3 14.8 m 估算（待核实）",
+     "confidence": "参数估算"
+    }
+   ]
+  },
+  {
+   "id": "W-06",
+   "front_edge": {
+    "from": [
+     -404.13,
+     -84.2
+    ],
+    "to": [
+     -395.0,
+     -58.79
+    ]
+   },
+   "rows": 8,
+   "first_row_z_m": 3.115,
+   "first_row_setback_m": 1.0,
+   "row_depth_m": 0.85,
+   "row_rise_m": 0.45,
+   "facing_azimuth_deg": 109.8,
+   "tier": "一层东向翼（T6 重刹区）",
+   "ground_z_m": 1.629,
+   "seat_numbering": "从赛道看向看台自左向右（面向赛道时 1 号座在右侧）",
+   "sources": [
+    {
+     "field": "id/rows",
+     "source": "GPDestinations 2026 看台分区评测 https://gpdestinations.com/tickets-abu-dhabi-f1-grand-prix/abu-dhabi-grand-prix-west-grandstand-review/：L1 为 W-00..W-08（8 排 A–H；W-00..02 朝北，W-03..08 朝东，W-02 与 W-03 间为 T6 缓冲区通道），L2 为 W-09..W-15（4 排 A–D），L3 为 W-16..W-22（4 排 A–D）",
+     "confidence": "照片校正"
+    },
+    {
+     "field": "first_row_z_m/row_rise_m",
+     "source": "三层永久看台，L2/L3 跨越 T6 缓冲区上方；标高按 L1 3.2 m、L2 10.0 m、L3 14.8 m 估算（待核实）",
+     "confidence": "参数估算"
+    }
+   ]
+  },
+  {
+   "id": "W-07",
+   "front_edge": {
+    "from": [
+     -393.7,
+     -55.18
+    ],
+    "to": [
+     -384.56,
+     -29.77
+    ]
+   },
+   "rows": 8,
+   "first_row_z_m": 3.028,
+   "first_row_setback_m": 1.0,
+   "row_depth_m": 0.85,
+   "row_rise_m": 0.45,
+   "facing_azimuth_deg": 109.8,
+   "tier": "一层东向翼（T6 重刹区）",
+   "ground_z_m": 1.542,
+   "seat_numbering": "从赛道看向看台自左向右（面向赛道时 1 号座在右侧）",
+   "sources": [
+    {
+     "field": "id/rows",
+     "source": "GPDestinations 2026 看台分区评测 https://gpdestinations.com/tickets-abu-dhabi-f1-grand-prix/abu-dhabi-grand-prix-west-grandstand-review/：L1 为 W-00..W-08（8 排 A–H；W-00..02 朝北，W-03..08 朝东，W-02 与 W-03 间为 T6 缓冲区通道），L2 为 W-09..W-15（4 排 A–D），L3 为 W-16..W-22（4 排 A–D）",
+     "confidence": "照片校正"
+    },
+    {
+     "field": "first_row_z_m/row_rise_m",
+     "source": "三层永久看台，L2/L3 跨越 T6 缓冲区上方；标高按 L1 3.2 m、L2 10.0 m、L3 14.8 m 估算（待核实）",
+     "confidence": "参数估算"
+    }
+   ]
+  },
+  {
+   "id": "W-08",
+   "front_edge": {
+    "from": [
+     -383.26,
+     -26.16
+    ],
+    "to": [
+     -374.12,
+     -0.75
+    ]
+   },
+   "rows": 8,
+   "first_row_z_m": 2.808,
+   "first_row_setback_m": 1.0,
+   "row_depth_m": 0.85,
+   "row_rise_m": 0.45,
+   "facing_azimuth_deg": 109.8,
+   "tier": "一层东向翼（T6 重刹区）",
+   "ground_z_m": 1.322,
+   "seat_numbering": "从赛道看向看台自左向右（面向赛道时 1 号座在右侧）",
+   "sources": [
+    {
+     "field": "id/rows",
+     "source": "GPDestinations 2026 看台分区评测 https://gpdestinations.com/tickets-abu-dhabi-f1-grand-prix/abu-dhabi-grand-prix-west-grandstand-review/：L1 为 W-00..W-08（8 排 A–H；W-00..02 朝北，W-03..08 朝东，W-02 与 W-03 间为 T6 缓冲区通道），L2 为 W-09..W-15（4 排 A–D），L3 为 W-16..W-22（4 排 A–D）",
+     "confidence": "照片校正"
+    },
+    {
+     "field": "first_row_z_m/row_rise_m",
+     "source": "三层永久看台，L2/L3 跨越 T6 缓冲区上方；标高按 L1 3.2 m、L2 10.0 m、L3 14.8 m 估算（待核实）",
+     "confidence": "参数估算"
+    }
+   ]
+  },
+  {
+   "id": "W-09",
+   "front_edge": {
+    "from": [
+     -349.37,
+     -238.38
+    ],
+    "to": [
+     -383.45,
+     -219.43
+    ]
+   },
+   "rows": 4,
+   "first_row_z_m": 10.775,
+   "first_row_setback_m": 9.0,
+   "row_depth_m": 0.9,
+   "row_rise_m": 0.48,
+   "facing_azimuth_deg": 29.1,
+   "tier": "二层看台（Yas Suite）",
+   "ground_z_m": 2.489,
+   "seat_numbering": "从赛道看向看台自左向右（面向赛道时 1 号座在右侧）",
+   "sources": [
+    {
+     "field": "id/rows",
+     "source": "GPDestinations 2026 看台分区评测 https://gpdestinations.com/tickets-abu-dhabi-f1-grand-prix/abu-dhabi-grand-prix-west-grandstand-review/：L1 为 W-00..W-08（8 排 A–H；W-00..02 朝北，W-03..08 朝东，W-02 与 W-03 间为 T6 缓冲区通道），L2 为 W-09..W-15（4 排 A–D），L3 为 W-16..W-22（4 排 A–D）",
+     "confidence": "照片校正"
+    },
+    {
+     "field": "first_row_z_m/row_rise_m",
+     "source": "三层永久看台，L2/L3 跨越 T6 缓冲区上方；标高按 L1 3.2 m、L2 10.0 m、L3 14.8 m 估算（待核实）",
+     "confidence": "参数估算"
+    }
+   ]
+  },
+  {
+   "id": "W-10",
+   "front_edge": {
+    "from": [
+     -390.67,
+     -215.4
+    ],
+    "to": [
+     -424.68,
+     -196.32
+    ]
+   },
+   "rows": 4,
+   "first_row_z_m": 10.499,
+   "first_row_setback_m": 9.0,
+   "row_depth_m": 0.9,
+   "row_rise_m": 0.48,
+   "facing_azimuth_deg": 29.3,
+   "tier": "二层看台（Yas Suite）",
+   "ground_z_m": 2.213,
+   "seat_numbering": "从赛道看向看台自左向右（面向赛道时 1 号座在右侧）",
+   "sources": [
+    {
+     "field": "id/rows",
+     "source": "GPDestinations 2026 看台分区评测 https://gpdestinations.com/tickets-abu-dhabi-f1-grand-prix/abu-dhabi-grand-prix-west-grandstand-review/：L1 为 W-00..W-08（8 排 A–H；W-00..02 朝北，W-03..08 朝东，W-02 与 W-03 间为 T6 缓冲区通道），L2 为 W-09..W-15（4 排 A–D），L3 为 W-16..W-22（4 排 A–D）",
+     "confidence": "照片校正"
+    },
+    {
+     "field": "first_row_z_m/row_rise_m",
+     "source": "三层永久看台，L2/L3 跨越 T6 缓冲区上方；标高按 L1 3.2 m、L2 10.0 m、L3 14.8 m 估算（待核实）",
+     "confidence": "参数估算"
+    }
+   ]
+  },
+  {
+   "id": "W-11",
+   "front_edge": {
+    "from": [
+     -435.0,
+     -170.0
+    ],
+    "to": [
+     -424.67,
+     -141.3
+    ]
+   },
+   "rows": 4,
+   "first_row_z_m": 10.282,
+   "first_row_setback_m": 9.0,
+   "row_depth_m": 0.9,
+   "row_rise_m": 0.48,
+   "facing_azimuth_deg": 109.8,
+   "tier": "二层看台（Yas Suite）",
+   "ground_z_m": 1.996,
+   "seat_numbering": "从赛道看向看台自左向右（面向赛道时 1 号座在右侧）",
+   "sources": [
+    {
+     "field": "id/rows",
+     "source": "GPDestinations 2026 看台分区评测 https://gpdestinations.com/tickets-abu-dhabi-f1-grand-prix/abu-dhabi-grand-prix-west-grandstand-review/：L1 为 W-00..W-08（8 排 A–H；W-00..02 朝北，W-03..08 朝东，W-02 与 W-03 间为 T6 缓冲区通道），L2 为 W-09..W-15（4 排 A–D），L3 为 W-16..W-22（4 排 A–D）",
+     "confidence": "照片校正"
+    },
+    {
+     "field": "first_row_z_m/row_rise_m",
+     "source": "三层永久看台，L2/L3 跨越 T6 缓冲区上方；标高按 L1 3.2 m、L2 10.0 m、L3 14.8 m 估算（待核实）",
+     "confidence": "参数估算"
+    }
+   ]
+  },
+  {
+   "id": "W-12",
+   "front_edge": {
+    "from": [
+     -422.47,
+     -135.18
+    ],
+    "to": [
+     -412.15,
+     -106.48
+    ]
+   },
+   "rows": 4,
+   "first_row_z_m": 10.0,
+   "first_row_setback_m": 9.0,
+   "row_depth_m": 0.9,
+   "row_rise_m": 0.48,
+   "facing_azimuth_deg": 109.8,
+   "tier": "二层看台（Yas Suite）",
+   "ground_z_m": 1.714,
+   "seat_numbering": "从赛道看向看台自左向右（面向赛道时 1 号座在右侧）",
+   "sources": [
+    {
+     "field": "id/rows",
+     "source": "GPDestinations 2026 看台分区评测 https://gpdestinations.com/tickets-abu-dhabi-f1-grand-prix/abu-dhabi-grand-prix-west-grandstand-review/：L1 为 W-00..W-08（8 排 A–H；W-00..02 朝北，W-03..08 朝东，W-02 与 W-03 间为 T6 缓冲区通道），L2 为 W-09..W-15（4 排 A–D），L3 为 W-16..W-22（4 排 A–D）",
+     "confidence": "照片校正"
+    },
+    {
+     "field": "first_row_z_m/row_rise_m",
+     "source": "三层永久看台，L2/L3 跨越 T6 缓冲区上方；标高按 L1 3.2 m、L2 10.0 m、L3 14.8 m 估算（待核实）",
+     "confidence": "参数估算"
+    }
+   ]
+  },
+  {
+   "id": "W-13",
+   "front_edge": {
+    "from": [
+     -409.94,
+     -100.35
+    ],
+    "to": [
+     -399.62,
+     -71.65
+    ]
+   },
+   "rows": 4,
+   "first_row_z_m": 9.938,
+   "first_row_setback_m": 9.0,
+   "row_depth_m": 0.9,
+   "row_rise_m": 0.48,
+   "facing_azimuth_deg": 109.8,
+   "tier": "二层看台（Yas Suite）",
+   "ground_z_m": 1.652,
+   "seat_numbering": "从赛道看向看台自左向右（面向赛道时 1 号座在右侧）",
+   "sources": [
+    {
+     "field": "id/rows",
+     "source": "GPDestinations 2026 看台分区评测 https://gpdestinations.com/tickets-abu-dhabi-f1-grand-prix/abu-dhabi-grand-prix-west-grandstand-review/：L1 为 W-00..W-08（8 排 A–H；W-00..02 朝北，W-03..08 朝东，W-02 与 W-03 间为 T6 缓冲区通道），L2 为 W-09..W-15（4 排 A–D），L3 为 W-16..W-22（4 排 A–D）",
+     "confidence": "照片校正"
+    },
+    {
+     "field": "first_row_z_m/row_rise_m",
+     "source": "三层永久看台，L2/L3 跨越 T6 缓冲区上方；标高按 L1 3.2 m、L2 10.0 m、L3 14.8 m 估算（待核实）",
+     "confidence": "参数估算"
+    }
+   ]
+  },
+  {
+   "id": "W-14",
+   "front_edge": {
+    "from": [
+     -397.42,
+     -65.53
+    ],
+    "to": [
+     -387.1,
+     -36.83
+    ]
+   },
+   "rows": 4,
+   "first_row_z_m": 9.87,
+   "first_row_setback_m": 9.0,
+   "row_depth_m": 0.9,
+   "row_rise_m": 0.48,
+   "facing_azimuth_deg": 109.8,
+   "tier": "二层看台（Yas Suite）",
+   "ground_z_m": 1.584,
+   "seat_numbering": "从赛道看向看台自左向右（面向赛道时 1 号座在右侧）",
+   "sources": [
+    {
+     "field": "id/rows",
+     "source": "GPDestinations 2026 看台分区评测 https://gpdestinations.com/tickets-abu-dhabi-f1-grand-prix/abu-dhabi-grand-prix-west-grandstand-review/：L1 为 W-00..W-08（8 排 A–H；W-00..02 朝北，W-03..08 朝东，W-02 与 W-03 间为 T6 缓冲区通道），L2 为 W-09..W-15（4 排 A–D），L3 为 W-16..W-22（4 排 A–D）",
+     "confidence": "照片校正"
+    },
+    {
+     "field": "first_row_z_m/row_rise_m",
+     "source": "三层永久看台，L2/L3 跨越 T6 缓冲区上方；标高按 L1 3.2 m、L2 10.0 m、L3 14.8 m 估算（待核实）",
+     "confidence": "参数估算"
+    }
+   ]
+  },
+  {
+   "id": "W-15",
+   "front_edge": {
+    "from": [
+     -384.89,
+     -30.7
+    ],
+    "to": [
+     -374.57,
+     -2.0
+    ]
+   },
+   "rows": 4,
+   "first_row_z_m": 9.626,
+   "first_row_setback_m": 9.0,
+   "row_depth_m": 0.9,
+   "row_rise_m": 0.48,
+   "facing_azimuth_deg": 109.8,
+   "tier": "二层看台（Yas Suite）",
+   "ground_z_m": 1.34,
+   "seat_numbering": "从赛道看向看台自左向右（面向赛道时 1 号座在右侧）",
+   "sources": [
+    {
+     "field": "id/rows",
+     "source": "GPDestinations 2026 看台分区评测 https://gpdestinations.com/tickets-abu-dhabi-f1-grand-prix/abu-dhabi-grand-prix-west-grandstand-review/：L1 为 W-00..W-08（8 排 A–H；W-00..02 朝北，W-03..08 朝东，W-02 与 W-03 间为 T6 缓冲区通道），L2 为 W-09..W-15（4 排 A–D），L3 为 W-16..W-22（4 排 A–D）",
+     "confidence": "照片校正"
+    },
+    {
+     "field": "first_row_z_m/row_rise_m",
+     "source": "三层永久看台，L2/L3 跨越 T6 缓冲区上方；标高按 L1 3.2 m、L2 10.0 m、L3 14.8 m 估算（待核实）",
+     "confidence": "参数估算"
+    }
+   ]
+  },
+  {
+   "id": "W-16",
+   "front_edge": {
+    "from": [
+     -349.37,
+     -238.38
+    ],
+    "to": [
+     -383.45,
+     -219.43
+    ]
+   },
+   "rows": 4,
+   "first_row_z_m": 15.575,
+   "first_row_setback_m": 14.0,
+   "row_depth_m": 0.9,
+   "row_rise_m": 0.48,
+   "facing_azimuth_deg": 29.1,
+   "tier": "三层看台（Premium Suite）",
+   "ground_z_m": 2.489,
+   "seat_numbering": "从赛道看向看台自左向右（面向赛道时 1 号座在右侧）",
+   "sources": [
+    {
+     "field": "id/rows",
+     "source": "GPDestinations 2026 看台分区评测 https://gpdestinations.com/tickets-abu-dhabi-f1-grand-prix/abu-dhabi-grand-prix-west-grandstand-review/：L1 为 W-00..W-08（8 排 A–H；W-00..02 朝北，W-03..08 朝东，W-02 与 W-03 间为 T6 缓冲区通道），L2 为 W-09..W-15（4 排 A–D），L3 为 W-16..W-22（4 排 A–D）",
+     "confidence": "照片校正"
+    },
+    {
+     "field": "first_row_z_m/row_rise_m",
+     "source": "三层永久看台，L2/L3 跨越 T6 缓冲区上方；标高按 L1 3.2 m、L2 10.0 m、L3 14.8 m 估算（待核实）",
+     "confidence": "参数估算"
+    }
+   ]
+  },
+  {
+   "id": "W-17",
+   "front_edge": {
+    "from": [
+     -390.67,
+     -215.4
+    ],
+    "to": [
+     -424.68,
+     -196.32
+    ]
+   },
+   "rows": 4,
+   "first_row_z_m": 15.299,
+   "first_row_setback_m": 14.0,
+   "row_depth_m": 0.9,
+   "row_rise_m": 0.48,
+   "facing_azimuth_deg": 29.3,
+   "tier": "三层看台（Premium Suite）",
+   "ground_z_m": 2.213,
+   "seat_numbering": "从赛道看向看台自左向右（面向赛道时 1 号座在右侧）",
+   "sources": [
+    {
+     "field": "id/rows",
+     "source": "GPDestinations 2026 看台分区评测 https://gpdestinations.com/tickets-abu-dhabi-f1-grand-prix/abu-dhabi-grand-prix-west-grandstand-review/：L1 为 W-00..W-08（8 排 A–H；W-00..02 朝北，W-03..08 朝东，W-02 与 W-03 间为 T6 缓冲区通道），L2 为 W-09..W-15（4 排 A–D），L3 为 W-16..W-22（4 排 A–D）",
+     "confidence": "照片校正"
+    },
+    {
+     "field": "first_row_z_m/row_rise_m",
+     "source": "三层永久看台，L2/L3 跨越 T6 缓冲区上方；标高按 L1 3.2 m、L2 10.0 m、L3 14.8 m 估算（待核实）",
+     "confidence": "参数估算"
+    }
+   ]
+  },
+  {
+   "id": "W-18",
+   "front_edge": {
+    "from": [
+     -435.0,
+     -170.0
+    ],
+    "to": [
+     -424.67,
+     -141.3
+    ]
+   },
+   "rows": 4,
+   "first_row_z_m": 15.082,
+   "first_row_setback_m": 14.0,
+   "row_depth_m": 0.9,
+   "row_rise_m": 0.48,
+   "facing_azimuth_deg": 109.8,
+   "tier": "三层看台（Premium Suite）",
+   "ground_z_m": 1.996,
+   "seat_numbering": "从赛道看向看台自左向右（面向赛道时 1 号座在右侧）",
+   "sources": [
+    {
+     "field": "id/rows",
+     "source": "GPDestinations 2026 看台分区评测 https://gpdestinations.com/tickets-abu-dhabi-f1-grand-prix/abu-dhabi-grand-prix-west-grandstand-review/：L1 为 W-00..W-08（8 排 A–H；W-00..02 朝北，W-03..08 朝东，W-02 与 W-03 间为 T6 缓冲区通道），L2 为 W-09..W-15（4 排 A–D），L3 为 W-16..W-22（4 排 A–D）",
+     "confidence": "照片校正"
+    },
+    {
+     "field": "first_row_z_m/row_rise_m",
+     "source": "三层永久看台，L2/L3 跨越 T6 缓冲区上方；标高按 L1 3.2 m、L2 10.0 m、L3 14.8 m 估算（待核实）",
+     "confidence": "参数估算"
+    }
+   ]
+  },
+  {
+   "id": "W-19",
+   "front_edge": {
+    "from": [
+     -422.47,
+     -135.18
+    ],
+    "to": [
+     -412.15,
+     -106.48
+    ]
+   },
+   "rows": 4,
+   "first_row_z_m": 14.8,
+   "first_row_setback_m": 14.0,
+   "row_depth_m": 0.9,
+   "row_rise_m": 0.48,
+   "facing_azimuth_deg": 109.8,
+   "tier": "三层看台（Premium Suite）",
+   "ground_z_m": 1.714,
+   "seat_numbering": "从赛道看向看台自左向右（面向赛道时 1 号座在右侧）",
+   "sources": [
+    {
+     "field": "id/rows",
+     "source": "GPDestinations 2026 看台分区评测 https://gpdestinations.com/tickets-abu-dhabi-f1-grand-prix/abu-dhabi-grand-prix-west-grandstand-review/：L1 为 W-00..W-08（8 排 A–H；W-00..02 朝北，W-03..08 朝东，W-02 与 W-03 间为 T6 缓冲区通道），L2 为 W-09..W-15（4 排 A–D），L3 为 W-16..W-22（4 排 A–D）",
+     "confidence": "照片校正"
+    },
+    {
+     "field": "first_row_z_m/row_rise_m",
+     "source": "三层永久看台，L2/L3 跨越 T6 缓冲区上方；标高按 L1 3.2 m、L2 10.0 m、L3 14.8 m 估算（待核实）",
+     "confidence": "参数估算"
+    }
+   ]
+  },
+  {
+   "id": "W-20",
+   "front_edge": {
+    "from": [
+     -409.94,
+     -100.35
+    ],
+    "to": [
+     -399.62,
+     -71.65
+    ]
+   },
+   "rows": 4,
+   "first_row_z_m": 14.738,
+   "first_row_setback_m": 14.0,
+   "row_depth_m": 0.9,
+   "row_rise_m": 0.48,
+   "facing_azimuth_deg": 109.8,
+   "tier": "三层看台（Premium Suite）",
+   "ground_z_m": 1.652,
+   "seat_numbering": "从赛道看向看台自左向右（面向赛道时 1 号座在右侧）",
+   "sources": [
+    {
+     "field": "id/rows",
+     "source": "GPDestinations 2026 看台分区评测 https://gpdestinations.com/tickets-abu-dhabi-f1-grand-prix/abu-dhabi-grand-prix-west-grandstand-review/：L1 为 W-00..W-08（8 排 A–H；W-00..02 朝北，W-03..08 朝东，W-02 与 W-03 间为 T6 缓冲区通道），L2 为 W-09..W-15（4 排 A–D），L3 为 W-16..W-22（4 排 A–D）",
+     "confidence": "照片校正"
+    },
+    {
+     "field": "first_row_z_m/row_rise_m",
+     "source": "三层永久看台，L2/L3 跨越 T6 缓冲区上方；标高按 L1 3.2 m、L2 10.0 m、L3 14.8 m 估算（待核实）",
+     "confidence": "参数估算"
+    }
+   ]
+  },
+  {
+   "id": "W-21",
+   "front_edge": {
+    "from": [
+     -397.42,
+     -65.53
+    ],
+    "to": [
+     -387.1,
+     -36.83
+    ]
+   },
+   "rows": 4,
+   "first_row_z_m": 14.67,
+   "first_row_setback_m": 14.0,
+   "row_depth_m": 0.9,
+   "row_rise_m": 0.48,
+   "facing_azimuth_deg": 109.8,
+   "tier": "三层看台（Premium Suite）",
+   "ground_z_m": 1.584,
+   "seat_numbering": "从赛道看向看台自左向右（面向赛道时 1 号座在右侧）",
+   "sources": [
+    {
+     "field": "id/rows",
+     "source": "GPDestinations 2026 看台分区评测 https://gpdestinations.com/tickets-abu-dhabi-f1-grand-prix/abu-dhabi-grand-prix-west-grandstand-review/：L1 为 W-00..W-08（8 排 A–H；W-00..02 朝北，W-03..08 朝东，W-02 与 W-03 间为 T6 缓冲区通道），L2 为 W-09..W-15（4 排 A–D），L3 为 W-16..W-22（4 排 A–D）",
+     "confidence": "照片校正"
+    },
+    {
+     "field": "first_row_z_m/row_rise_m",
+     "source": "三层永久看台，L2/L3 跨越 T6 缓冲区上方；标高按 L1 3.2 m、L2 10.0 m、L3 14.8 m 估算（待核实）",
+     "confidence": "参数估算"
+    }
+   ]
+  },
+  {
+   "id": "W-22",
+   "front_edge": {
+    "from": [
+     -384.89,
+     -30.7
+    ],
+    "to": [
+     -374.57,
+     -2.0
+    ]
+   },
+   "rows": 4,
+   "first_row_z_m": 14.426,
+   "first_row_setback_m": 14.0,
+   "row_depth_m": 0.9,
+   "row_rise_m": 0.48,
+   "facing_azimuth_deg": 109.8,
+   "tier": "三层看台（Premium Suite）",
+   "ground_z_m": 1.34,
+   "seat_numbering": "从赛道看向看台自左向右（面向赛道时 1 号座在右侧）",
+   "sources": [
+    {
+     "field": "id/rows",
+     "source": "GPDestinations 2026 看台分区评测 https://gpdestinations.com/tickets-abu-dhabi-f1-grand-prix/abu-dhabi-grand-prix-west-grandstand-review/：L1 为 W-00..W-08（8 排 A–H；W-00..02 朝北，W-03..08 朝东，W-02 与 W-03 间为 T6 缓冲区通道），L2 为 W-09..W-15（4 排 A–D），L3 为 W-16..W-22（4 排 A–D）",
+     "confidence": "照片校正"
+    },
+    {
+     "field": "first_row_z_m/row_rise_m",
+     "source": "三层永久看台，L2/L3 跨越 T6 缓冲区上方；标高按 L1 3.2 m、L2 10.0 m、L3 14.8 m 估算（待核实）",
+     "confidence": "参数估算"
+    }
+   ]
+  }
+ ],
+ "YMC-MARINA": [
+  {
+   "id": "MR-01",
+   "front_edge": {
+    "from": [
+     -10.38,
+     -601.25
+    ],
+    "to": [
+     -35.68,
+     -580.85
+    ]
+   },
+   "rows": 15,
+   "first_row_z_m": 8.749,
+   "first_row_setback_m": 1.5,
+   "row_depth_m": 0.85,
+   "row_rise_m": 0.45,
+   "facing_azimuth_deg": 38.9,
+   "tier": "三层公众看台",
+   "ground_z_m": 1.067,
+   "seat_numbering": "从赛道看向看台自左向右（面向赛道时 1 号座在右侧）",
+   "sources": [
+    {
+     "field": "id/rows",
+     "source": "Oversteer48 2026-10 座位平面与实拍指南 https://oversteer48.com/marina-grandstand-abu-dhabi/：公众座席位于三层（底层为 F2/F4 支援赛事维修库，二层为包厢），共 7 区 MR-01..MR-07，每区 15 排（A–Q，无 I、O）",
+     "confidence": "照片校正"
+    },
+    {
+     "field": "first_row_z_m",
+     "source": "座席始于三层（支援维修库与二层包厢之上），首排标高取 9.2 m（参数估算，待核实）",
+     "confidence": "参数估算"
+    }
+   ]
+  },
+  {
+   "id": "MR-02",
+   "front_edge": {
+    "from": [
+     -38.99,
+     -578.18
+    ],
+    "to": [
+     -64.3,
+     -557.79
+    ]
+   },
+   "rows": 15,
+   "first_row_z_m": 8.766,
+   "first_row_setback_m": 1.5,
+   "row_depth_m": 0.85,
+   "row_rise_m": 0.45,
+   "facing_azimuth_deg": 38.9,
+   "tier": "三层公众看台",
+   "ground_z_m": 1.084,
+   "seat_numbering": "从赛道看向看台自左向右（面向赛道时 1 号座在右侧）",
+   "sources": [
+    {
+     "field": "id/rows",
+     "source": "Oversteer48 2026-10 座位平面与实拍指南 https://oversteer48.com/marina-grandstand-abu-dhabi/：公众座席位于三层（底层为 F2/F4 支援赛事维修库，二层为包厢），共 7 区 MR-01..MR-07，每区 15 排（A–Q，无 I、O）",
+     "confidence": "照片校正"
+    },
+    {
+     "field": "first_row_z_m",
+     "source": "座席始于三层（支援维修库与二层包厢之上），首排标高取 9.2 m（参数估算，待核实）",
+     "confidence": "参数估算"
+    }
+   ]
+  },
+  {
+   "id": "MR-03",
+   "front_edge": {
+    "from": [
+     -67.61,
+     -555.12
+    ],
+    "to": [
+     -92.91,
+     -534.72
+    ]
+   },
+   "rows": 15,
+   "first_row_z_m": 8.984,
+   "first_row_setback_m": 1.5,
+   "row_depth_m": 0.85,
+   "row_rise_m": 0.45,
+   "facing_azimuth_deg": 38.9,
+   "tier": "三层公众看台",
+   "ground_z_m": 1.302,
+   "seat_numbering": "从赛道看向看台自左向右（面向赛道时 1 号座在右侧）",
+   "sources": [
+    {
+     "field": "id/rows",
+     "source": "Oversteer48 2026-10 座位平面与实拍指南 https://oversteer48.com/marina-grandstand-abu-dhabi/：公众座席位于三层（底层为 F2/F4 支援赛事维修库，二层为包厢），共 7 区 MR-01..MR-07，每区 15 排（A–Q，无 I、O）",
+     "confidence": "照片校正"
+    },
+    {
+     "field": "first_row_z_m",
+     "source": "座席始于三层（支援维修库与二层包厢之上），首排标高取 9.2 m（参数估算，待核实）",
+     "confidence": "参数估算"
+    }
+   ]
+  },
+  {
+   "id": "MR-04",
+   "front_edge": {
+    "from": [
+     -96.23,
+     -532.05
+    ],
+    "to": [
+     -121.53,
+     -511.65
+    ]
+   },
+   "rows": 15,
+   "first_row_z_m": 9.2,
+   "first_row_setback_m": 1.5,
+   "row_depth_m": 0.85,
+   "row_rise_m": 0.45,
+   "facing_azimuth_deg": 38.9,
+   "tier": "三层公众看台",
+   "ground_z_m": 1.518,
+   "seat_numbering": "从赛道看向看台自左向右（面向赛道时 1 号座在右侧）",
+   "sources": [
+    {
+     "field": "id/rows",
+     "source": "Oversteer48 2026-10 座位平面与实拍指南 https://oversteer48.com/marina-grandstand-abu-dhabi/：公众座席位于三层（底层为 F2/F4 支援赛事维修库，二层为包厢），共 7 区 MR-01..MR-07，每区 15 排（A–Q，无 I、O）",
+     "confidence": "照片校正"
+    },
+    {
+     "field": "first_row_z_m",
+     "source": "座席始于三层（支援维修库与二层包厢之上），首排标高取 9.2 m（参数估算，待核实）",
+     "confidence": "参数估算"
+    }
+   ]
+  },
+  {
+   "id": "MR-05",
+   "front_edge": {
+    "from": [
+     -124.84,
+     -508.98
+    ],
+    "to": [
+     -150.15,
+     -488.59
+    ]
+   },
+   "rows": 15,
+   "first_row_z_m": 9.373,
+   "first_row_setback_m": 1.5,
+   "row_depth_m": 0.85,
+   "row_rise_m": 0.45,
+   "facing_azimuth_deg": 38.9,
+   "tier": "三层公众看台",
+   "ground_z_m": 1.691,
+   "seat_numbering": "从赛道看向看台自左向右（面向赛道时 1 号座在右侧）",
+   "sources": [
+    {
+     "field": "id/rows",
+     "source": "Oversteer48 2026-10 座位平面与实拍指南 https://oversteer48.com/marina-grandstand-abu-dhabi/：公众座席位于三层（底层为 F2/F4 支援赛事维修库，二层为包厢），共 7 区 MR-01..MR-07，每区 15 排（A–Q，无 I、O）",
+     "confidence": "照片校正"
+    },
+    {
+     "field": "first_row_z_m",
+     "source": "座席始于三层（支援维修库与二层包厢之上），首排标高取 9.2 m（参数估算，待核实）",
+     "confidence": "参数估算"
+    }
+   ]
+  },
+  {
+   "id": "MR-06",
+   "front_edge": {
+    "from": [
+     -153.46,
+     -485.92
+    ],
+    "to": [
+     -178.77,
+     -465.52
+    ]
+   },
+   "rows": 15,
+   "first_row_z_m": 9.49,
+   "first_row_setback_m": 1.5,
+   "row_depth_m": 0.85,
+   "row_rise_m": 0.45,
+   "facing_azimuth_deg": 38.9,
+   "tier": "三层公众看台",
+   "ground_z_m": 1.808,
+   "seat_numbering": "从赛道看向看台自左向右（面向赛道时 1 号座在右侧）",
+   "sources": [
+    {
+     "field": "id/rows",
+     "source": "Oversteer48 2026-10 座位平面与实拍指南 https://oversteer48.com/marina-grandstand-abu-dhabi/：公众座席位于三层（底层为 F2/F4 支援赛事维修库，二层为包厢），共 7 区 MR-01..MR-07，每区 15 排（A–Q，无 I、O）",
+     "confidence": "照片校正"
+    },
+    {
+     "field": "first_row_z_m",
+     "source": "座席始于三层（支援维修库与二层包厢之上），首排标高取 9.2 m（参数估算，待核实）",
+     "confidence": "参数估算"
+    }
+   ]
+  },
+  {
+   "id": "MR-07",
+   "front_edge": {
+    "from": [
+     -182.08,
+     -462.85
+    ],
+    "to": [
+     -207.38,
+     -442.46
+    ]
+   },
+   "rows": 15,
+   "first_row_z_m": 9.511,
+   "first_row_setback_m": 1.5,
+   "row_depth_m": 0.85,
+   "row_rise_m": 0.45,
+   "facing_azimuth_deg": 38.9,
+   "tier": "三层公众看台",
+   "ground_z_m": 1.829,
+   "seat_numbering": "从赛道看向看台自左向右（面向赛道时 1 号座在右侧）",
+   "sources": [
+    {
+     "field": "id/rows",
+     "source": "Oversteer48 2026-10 座位平面与实拍指南 https://oversteer48.com/marina-grandstand-abu-dhabi/：公众座席位于三层（底层为 F2/F4 支援赛事维修库，二层为包厢），共 7 区 MR-01..MR-07，每区 15 排（A–Q，无 I、O）",
+     "confidence": "照片校正"
+    },
+    {
+     "field": "first_row_z_m",
+     "source": "座席始于三层（支援维修库与二层包厢之上），首排标高取 9.2 m（参数估算，待核实）",
+     "confidence": "参数估算"
+    }
+   ]
+  }
+ ],
+ "YMC-SOUTH": [
+  {
+   "id": "S-01",
+   "front_edge": {
+    "from": [
+     379.16,
+     -805.98
+    ],
+    "to": [
+     335.29,
+     -786.51
+    ]
+   },
+   "rows": 13,
+   "first_row_z_m": 3.666,
+   "first_row_setback_m": 1.2,
+   "row_depth_m": 0.85,
+   "row_rise_m": 0.45,
+   "facing_azimuth_deg": 23.9,
+   "tier": "下层看台（Level 2）",
+   "ground_z_m": 1.384,
+   "seat_numbering": "从赛道看向看台自左向右（面向赛道时 1 号座在右侧）",
+   "sources": [
+    {
+     "field": "id/rows",
+     "source": "Oversteer48 2026-10 座位平面与实拍指南 https://oversteer48.com/south-grandstand-abu-dhabi-yas-marina/：共 8 区，下层（Level 2）为 S-01..S-04（13 排 A–N，无 I），上层（Level 4，悬挑覆盖下层后几排）为 S-05..S-08（9 排 A–J，无 I）",
+     "confidence": "照片校正"
+    },
+    {
+     "field": "first_row_z_m/setback",
+     "source": "下层首排取 3.5 m；上层悬挑于下层第 10 排上方，首排取 12.2 m、退距 9.0 m（参数估算）",
+     "confidence": "参数估算"
+    }
+   ]
+  },
+  {
+   "id": "S-02",
+   "front_edge": {
+    "from": [
+     329.43,
+     -783.91
+    ],
+    "to": [
+     285.56,
+     -764.44
+    ]
+   },
+   "rows": 13,
+   "first_row_z_m": 3.42,
+   "first_row_setback_m": 1.2,
+   "row_depth_m": 0.85,
+   "row_rise_m": 0.45,
+   "facing_azimuth_deg": 23.9,
+   "tier": "下层看台（Level 2）",
+   "ground_z_m": 1.138,
+   "seat_numbering": "从赛道看向看台自左向右（面向赛道时 1 号座在右侧）",
+   "sources": [
+    {
+     "field": "id/rows",
+     "source": "Oversteer48 2026-10 座位平面与实拍指南 https://oversteer48.com/south-grandstand-abu-dhabi-yas-marina/：共 8 区，下层（Level 2）为 S-01..S-04（13 排 A–N，无 I），上层（Level 4，悬挑覆盖下层后几排）为 S-05..S-08（9 排 A–J，无 I）",
+     "confidence": "照片校正"
+    },
+    {
+     "field": "first_row_z_m/setback",
+     "source": "下层首排取 3.5 m；上层悬挑于下层第 10 排上方，首排取 12.2 m、退距 9.0 m（参数估算）",
+     "confidence": "参数估算"
+    }
+   ]
+  },
+  {
+   "id": "S-03",
+   "front_edge": {
+    "from": [
+     279.7,
+     -761.84
+    ],
+    "to": [
+     235.83,
+     -742.37
+    ]
+   },
+   "rows": 13,
+   "first_row_z_m": 3.467,
+   "first_row_setback_m": 1.2,
+   "row_depth_m": 0.85,
+   "row_rise_m": 0.45,
+   "facing_azimuth_deg": 23.9,
+   "tier": "下层看台（Level 2）",
+   "ground_z_m": 1.185,
+   "seat_numbering": "从赛道看向看台自左向右（面向赛道时 1 号座在右侧）",
+   "sources": [
+    {
+     "field": "id/rows",
+     "source": "Oversteer48 2026-10 座位平面与实拍指南 https://oversteer48.com/south-grandstand-abu-dhabi-yas-marina/：共 8 区，下层（Level 2）为 S-01..S-04（13 排 A–N，无 I），上层（Level 4，悬挑覆盖下层后几排）为 S-05..S-08（9 排 A–J，无 I）",
+     "confidence": "照片校正"
+    },
+    {
+     "field": "first_row_z_m/setback",
+     "source": "下层首排取 3.5 m；上层悬挑于下层第 10 排上方，首排取 12.2 m、退距 9.0 m（参数估算）",
+     "confidence": "参数估算"
+    }
+   ]
+  },
+  {
+   "id": "S-04",
+   "front_edge": {
+    "from": [
+     229.97,
+     -739.77
+    ],
+    "to": [
+     186.1,
+     -720.3
+    ]
+   },
+   "rows": 13,
+   "first_row_z_m": 3.532,
+   "first_row_setback_m": 1.2,
+   "row_depth_m": 0.85,
+   "row_rise_m": 0.45,
+   "facing_azimuth_deg": 23.9,
+   "tier": "下层看台（Level 2）",
+   "ground_z_m": 1.25,
+   "seat_numbering": "从赛道看向看台自左向右（面向赛道时 1 号座在右侧）",
+   "sources": [
+    {
+     "field": "id/rows",
+     "source": "Oversteer48 2026-10 座位平面与实拍指南 https://oversteer48.com/south-grandstand-abu-dhabi-yas-marina/：共 8 区，下层（Level 2）为 S-01..S-04（13 排 A–N，无 I），上层（Level 4，悬挑覆盖下层后几排）为 S-05..S-08（9 排 A–J，无 I）",
+     "confidence": "照片校正"
+    },
+    {
+     "field": "first_row_z_m/setback",
+     "source": "下层首排取 3.5 m；上层悬挑于下层第 10 排上方，首排取 12.2 m、退距 9.0 m（参数估算）",
+     "confidence": "参数估算"
+    }
+   ]
+  },
+  {
+   "id": "S-05",
+   "front_edge": {
+    "from": [
+     379.16,
+     -805.98
+    ],
+    "to": [
+     335.29,
+     -786.51
+    ]
+   },
+   "rows": 9,
+   "first_row_z_m": 12.366,
+   "first_row_setback_m": 9.0,
+   "row_depth_m": 0.85,
+   "row_rise_m": 0.48,
+   "facing_azimuth_deg": 23.9,
+   "tier": "上层看台（Level 4）",
+   "ground_z_m": 1.384,
+   "seat_numbering": "从赛道看向看台自左向右（面向赛道时 1 号座在右侧）",
+   "sources": [
+    {
+     "field": "id/rows",
+     "source": "Oversteer48 2026-10 座位平面与实拍指南 https://oversteer48.com/south-grandstand-abu-dhabi-yas-marina/：共 8 区，下层（Level 2）为 S-01..S-04（13 排 A–N，无 I），上层（Level 4，悬挑覆盖下层后几排）为 S-05..S-08（9 排 A–J，无 I）",
+     "confidence": "照片校正"
+    },
+    {
+     "field": "first_row_z_m/setback",
+     "source": "下层首排取 3.5 m；上层悬挑于下层第 10 排上方，首排取 12.2 m、退距 9.0 m（参数估算）",
+     "confidence": "参数估算"
+    }
+   ]
+  },
+  {
+   "id": "S-06",
+   "front_edge": {
+    "from": [
+     329.43,
+     -783.91
+    ],
+    "to": [
+     285.56,
+     -764.44
+    ]
+   },
+   "rows": 9,
+   "first_row_z_m": 12.12,
+   "first_row_setback_m": 9.0,
+   "row_depth_m": 0.85,
+   "row_rise_m": 0.48,
+   "facing_azimuth_deg": 23.9,
+   "tier": "上层看台（Level 4）",
+   "ground_z_m": 1.138,
+   "seat_numbering": "从赛道看向看台自左向右（面向赛道时 1 号座在右侧）",
+   "sources": [
+    {
+     "field": "id/rows",
+     "source": "Oversteer48 2026-10 座位平面与实拍指南 https://oversteer48.com/south-grandstand-abu-dhabi-yas-marina/：共 8 区，下层（Level 2）为 S-01..S-04（13 排 A–N，无 I），上层（Level 4，悬挑覆盖下层后几排）为 S-05..S-08（9 排 A–J，无 I）",
+     "confidence": "照片校正"
+    },
+    {
+     "field": "first_row_z_m/setback",
+     "source": "下层首排取 3.5 m；上层悬挑于下层第 10 排上方，首排取 12.2 m、退距 9.0 m（参数估算）",
+     "confidence": "参数估算"
+    }
+   ]
+  },
+  {
+   "id": "S-07",
+   "front_edge": {
+    "from": [
+     279.7,
+     -761.84
+    ],
+    "to": [
+     235.83,
+     -742.37
+    ]
+   },
+   "rows": 9,
+   "first_row_z_m": 12.167,
+   "first_row_setback_m": 9.0,
+   "row_depth_m": 0.85,
+   "row_rise_m": 0.48,
+   "facing_azimuth_deg": 23.9,
+   "tier": "上层看台（Level 4）",
+   "ground_z_m": 1.185,
+   "seat_numbering": "从赛道看向看台自左向右（面向赛道时 1 号座在右侧）",
+   "sources": [
+    {
+     "field": "id/rows",
+     "source": "Oversteer48 2026-10 座位平面与实拍指南 https://oversteer48.com/south-grandstand-abu-dhabi-yas-marina/：共 8 区，下层（Level 2）为 S-01..S-04（13 排 A–N，无 I），上层（Level 4，悬挑覆盖下层后几排）为 S-05..S-08（9 排 A–J，无 I）",
+     "confidence": "照片校正"
+    },
+    {
+     "field": "first_row_z_m/setback",
+     "source": "下层首排取 3.5 m；上层悬挑于下层第 10 排上方，首排取 12.2 m、退距 9.0 m（参数估算）",
+     "confidence": "参数估算"
+    }
+   ]
+  },
+  {
+   "id": "S-08",
+   "front_edge": {
+    "from": [
+     229.97,
+     -739.77
+    ],
+    "to": [
+     186.1,
+     -720.3
+    ]
+   },
+   "rows": 9,
+   "first_row_z_m": 12.232,
+   "first_row_setback_m": 9.0,
+   "row_depth_m": 0.85,
+   "row_rise_m": 0.48,
+   "facing_azimuth_deg": 23.9,
+   "tier": "上层看台（Level 4）",
+   "ground_z_m": 1.25,
+   "seat_numbering": "从赛道看向看台自左向右（面向赛道时 1 号座在右侧）",
+   "sources": [
+    {
+     "field": "id/rows",
+     "source": "Oversteer48 2026-10 座位平面与实拍指南 https://oversteer48.com/south-grandstand-abu-dhabi-yas-marina/：共 8 区，下层（Level 2）为 S-01..S-04（13 排 A–N，无 I），上层（Level 4，悬挑覆盖下层后几排）为 S-05..S-08（9 排 A–J，无 I）",
+     "confidence": "照片校正"
+    },
+    {
+     "field": "first_row_z_m/setback",
+     "source": "下层首排取 3.5 m；上层悬挑于下层第 10 排上方，首排取 12.2 m、退距 9.0 m（参数估算）",
+     "confidence": "参数估算"
+    }
+   ]
+  }
+ ]
+}

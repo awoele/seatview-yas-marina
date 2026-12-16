@@ -1,0 +1,23 @@
+{
+ "version": "0.1",
+ "default_venue": "ymc",
+ "venues": [
+  {
+   "id": "ymc",
+   "name": "阿布扎比亚斯码头赛道",
+   "short_name": "亚斯码头赛道",
+   "location": "阿联酋 · 阿布扎比",
+   "data_dir": "./data/ymc/",
+   "event_badge": "12月4–6日",
+   "event_info": "5.28 km · 16 弯 · 5 座看台",
+   "modeled_osm_ids": [
+    "way/188731381",
+    "way/168411369",
+    "way/133907352",
+    "way/133907079",
+    "way/133907081"
+   ],
+   "vehicle_type": "car"
+  }
+ ]
+}

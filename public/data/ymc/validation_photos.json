@@ -1,0 +1,163 @@
+{
+ "version": "0.2",
+ "note": "含 4 张采用知识共享（CC）许可的公开实拍照片（存于 /photos/，完整署名见 /photos/CREDITS.txt）用于站内并排对照；其余条目仅记录外链，不存储图片。",
+ "collected_at": "2026-11-24",
+ "photos": [
+  {
+   "id": "YCC01",
+   "grandstand_id": "YMC-NORTH",
+   "section": "N-07",
+   "row": "B",
+   "year": 2012,
+   "local_image": "/photos/north_t5_2012.jpg",
+   "page_url": "https://commons.wikimedia.org/wiki/File:YasMarina1.jpeg",
+   "author": "Pi3.124",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "visible_refs": "T5 发夹弯弯心、北看台东西两翼、内场双大屏、远景太阳塔与 W 酒店",
+   "note": "2012 年拍摄（2021 改建前 T5 入弯较窄）；具体排座未公开，模型取 N-07 B 排参考机位"
+  },
+  {
+   "id": "YCC02",
+   "grandstand_id": "YMC-SOUTH",
+   "section": "S-02",
+   "row": "M",
+   "year": 2010,
+   "local_image": "/photos/south_day_2010.jpg",
+   "page_url": "https://www.flickr.com/photos/28112399@N04/5178366704",
+   "author": "JiteshJagadish",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "visible_refs": "前方内场大屏、亚斯游艇码头、跨赛道 W 酒店与右侧太阳塔",
+   "note": "2010 年拍摄（2021 改建前近处弯道形态与现行 T9 高速弯不同，远景地标方位不变）；具体排座未公开，取 S-02 M 排参考机位"
+  },
+  {
+   "id": "YCC03",
+   "grandstand_id": "YMC-SOUTH",
+   "section": "S-08",
+   "row": "A",
+   "year": 2010,
+   "local_image": "/photos/south_night_2010.jpg",
+   "page_url": "https://www.flickr.com/photos/28112399@N04/5178443808",
+   "author": "JiteshJagadish",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "time_of_day": 0.85,
+   "visible_refs": "夜赛灯光下的左侧码头看台、弯道内场与远处游艇港湾",
+   "note": "2010 年夜赛拍摄（2021 改建前近处弯道不同，可核对左侧码头看台与夜赛灯光氛围）；取 S-08 A 排参考机位"
+  },
+  {
+   "id": "YCC04",
+   "grandstand_id": "YMC-MAIN",
+   "section": "M-09",
+   "row": "A",
+   "year": 2011,
+   "local_image": "/photos/main_start_2011.jpg",
+   "page_url": "https://commons.wikimedia.org/wiki/File:GP2_2011_Final_Abu_Dhabi_001.jpg",
+   "author": "Jamie C2009",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "visible_refs": "起终点发车格、五红灯龙门架、直道末端跨赛道连桥与维修区侧护墙",
+   "note": "2011 年长焦拍摄（非 50mm 标准视角）；具体机位未公开，模型取主看台东端 M-09 A 排前缘长焦视角对照"
+  },
+  {
+   "id": "YVP01",
+   "grandstand_id": "YMC-MAIN",
+   "section": "M-03",
+   "row": null,
+   "year": 2024,
+   "page_url": "https://www.youtube.com/watch?v=AP7Orl7oUgo",
+   "visible_refs": "发车格前排、维修区车库、对面大屏与起终点直道"
+  },
+  {
+   "id": "YVP02",
+   "grandstand_id": "YMC-MAIN",
+   "section": null,
+   "row": null,
+   "year": 2025,
+   "page_url": "https://oversteer48.com/main-grandstand-abu-dhabi-yas-marina/",
+   "visible_refs": "M-01 至 M-09 各区实拍视角与座位图对照"
+  },
+  {
+   "id": "YVP03",
+   "grandstand_id": "YMC-NORTH",
+   "section": "N-04",
+   "row": null,
+   "year": 2025,
+   "page_url": "https://youtu.be/zodEb_MW3Dc",
+   "visible_refs": "T5 发夹弯弯心与出弯加速段"
+  },
+  {
+   "id": "YVP04",
+   "grandstand_id": "YMC-NORTH",
+   "section": "N-07",
+   "row": null,
+   "year": 2025,
+   "page_url": "https://youtu.be/Gsg7MKYYZ20",
+   "visible_refs": "正对 T5 发夹弯入弯、弯心与出弯全景"
+  },
+  {
+   "id": "YVP05",
+   "grandstand_id": "YMC-NORTH",
+   "section": "N-10",
+   "row": null,
+   "year": 2025,
+   "page_url": "https://youtu.be/LrZxFTD1KnA",
+   "visible_refs": "T5 重刹入弯区与内场双大屏"
+  },
+  {
+   "id": "YVP06",
+   "grandstand_id": "YMC-WEST",
+   "section": "W-02",
+   "row": null,
+   "year": 2025,
+   "page_url": "https://youtu.be/ifwjyBglOXA",
+   "visible_refs": "1.2 km 长直道正面驶来、T6/T7 减速弯与远端 T16"
+  },
+  {
+   "id": "YVP07",
+   "grandstand_id": "YMC-WEST",
+   "section": "W-06",
+   "row": null,
+   "year": 2025,
+   "page_url": "https://youtu.be/AYFu2MsgZYo",
+   "visible_refs": "T6 刹车区，并直望 T16 出弯与整条起终点直道"
+  },
+  {
+   "id": "YVP08",
+   "grandstand_id": "YMC-WEST",
+   "section": "W-07",
+   "row": null,
+   "year": 2025,
+   "page_url": "https://youtu.be/0wxFoJlcXa0",
+   "visible_refs": "T6 外侧及正对起跑直道纵深视野"
+  },
+  {
+   "id": "YVP09",
+   "grandstand_id": "YMC-MARINA",
+   "section": "MR-04",
+   "row": null,
+   "year": 2025,
+   "page_url": "https://youtu.be/ygdg9PR81XQ",
+   "visible_refs": "T8–T9 直道、对面游艇码头、T10–T13 连续弯与跨赛道酒店"
+  },
+  {
+   "id": "YVP10",
+   "grandstand_id": "YMC-SOUTH",
+   "section": "S-06",
+   "row": null,
+   "year": 2024,
+   "page_url": "https://gpdestinations.com/tickets-abu-dhabi-f1-grand-prix/",
+   "visible_refs": "T9 Marsa 高速弯、亚斯游艇码头与跨赛道 W 酒店全景"
+  },
+  {
+   "id": "YVP11",
+   "grandstand_id": "YMC-SOUTH",
+   "section": null,
+   "row": null,
+   "year": 2025,
+   "page_url": "https://youtu.be/tdCnw5e4dHI",
+   "visible_refs": "南看台俯瞰 T9 入弯与码头区实拍视频"
+  }
+ ]
+}

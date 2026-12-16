@@ -1,0 +1,16 @@
+{
+  "bounds": {
+    "xmin": -1400.0,
+    "xmax": 1400.0,
+    "ymin": -1300.0,
+    "ymax": 1500.0
+  },
+  "width_px": 513,
+  "height_px": 513,
+  "z_min_m": -3.7,
+  "z_max_m": 10.0,
+  "pixel_spacing_m": 5.46875,
+  "source": "Copernicus GLO-30 DSM N24E054（© DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA）",
+  "note": "像素值 0..65535 线性映射到 z_min..z_max；第一行对应 ymax（北）；像素中心落在 bounds 上",
+  "confidence": "参数估算"
+}

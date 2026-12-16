@@ -1,0 +1,6 @@
+Surface textures from Poly Haven (https://polyhaven.com), licensed CC0 1.0.
+asphalt_* : asphalt_pit_lane
+sand_*    : sand_01
+grass_*   : leafy_grass
+concrete_*: concrete_floor_02
+Resized to 512 px and recompressed.

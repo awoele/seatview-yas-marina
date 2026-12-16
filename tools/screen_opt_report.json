@@ -1,0 +1,758 @@
+{
+  "method": "multi-objective spatial optimization (zero-prior)",
+  "origin": {
+    "lon": 54.605463,
+    "lat": 24.46997,
+    "elev_m": 3.327,
+    "source": "lon/lat：bacinger/f1-circuits circuits/ae-2009.geojson LineString 第一个坐标点（MIT）；elev_m：Copernicus GLO-30 DSM 经建筑/赛道掩膜调和插值与平滑后在该点的正高（EGM2008，米）"
+  },
+  "stands": {
+    "YMC-MAIN": {
+      "name": "主看台（Main）",
+      "candidates_evaluated": 688,
+      "count_comparison": [
+        {
+          "screens": 1,
+          "score_100": 72.63
+        },
+        {
+          "screens": 2,
+          "score_100": 90.51
+        },
+        {
+          "screens": 3,
+          "score_100": 92.8
+        }
+      ],
+      "score_breakdown": {
+        "total": 92.8,
+        "s_leg": 99.2,
+        "s_occ": 100.0,
+        "s_erg": 86.0,
+        "s_sun": 99.8,
+        "s_aes": 100.0,
+        "tot_occ_pct": 0.0
+      },
+      "screens": [
+        {
+          "center": [
+            155.55,
+            -22.12,
+            24.43
+          ],
+          "width_m": 20.0,
+          "height_m": 11.25,
+          "facing_azimuth_deg": 351.9,
+          "yearly": true,
+          "mount": "roof",
+          "double_sided": false,
+          "confidence": "推演布置",
+          "source": "看台视界多目标大屏选址计算引擎 tools/screen_opt.py（100分制体验+建筑美学全局寻优）",
+          "_metrics": {
+            "dist_med_m": 79.3,
+            "theta_med_deg": 13.6,
+            "theta_min_deg": 9.2,
+            "yaw_med_deg": 20.0,
+            "elev_med_deg": 9.3,
+            "offaxis_max_deg": 42.5,
+            "track_blocked_pct": 0.0,
+            "sun_angle_deg": 109.9,
+            "min_track_clear_m": 33.8,
+            "bottom_z_m": 18.8,
+            "top_z_m": 30.05,
+            "wgs84": {
+              "lat": 24.46977,
+              "lon": 54.606997,
+              "bottom_alt_m": 22.13
+            },
+            "serves_seat_pct": 33.3,
+            "serves_seat_samples": 69
+          }
+        },
+        {
+          "center": [
+            35.42,
+            -39.23,
+            24.43
+          ],
+          "width_m": 20.0,
+          "height_m": 11.25,
+          "facing_azimuth_deg": 351.9,
+          "yearly": true,
+          "mount": "roof",
+          "double_sided": false,
+          "confidence": "推演布置",
+          "source": "看台视界多目标大屏选址计算引擎 tools/screen_opt.py（100分制体验+建筑美学全局寻优）",
+          "_metrics": {
+            "dist_med_m": 79.5,
+            "theta_med_deg": 13.2,
+            "theta_min_deg": 10.0,
+            "yaw_med_deg": 23.6,
+            "elev_med_deg": 9.5,
+            "offaxis_max_deg": 40.3,
+            "track_blocked_pct": 0.0,
+            "sun_angle_deg": 109.9,
+            "min_track_clear_m": 35.1,
+            "bottom_z_m": 18.8,
+            "top_z_m": 30.05,
+            "wgs84": {
+              "lat": 24.469616,
+              "lon": 54.605812,
+              "bottom_alt_m": 22.13
+            },
+            "serves_seat_pct": 33.3,
+            "serves_seat_samples": 69
+          }
+        },
+        {
+          "center": [
+            -84.71,
+            -56.33,
+            24.43
+          ],
+          "width_m": 20.0,
+          "height_m": 11.25,
+          "facing_azimuth_deg": 351.9,
+          "yearly": true,
+          "mount": "roof",
+          "double_sided": false,
+          "confidence": "推演布置",
+          "source": "看台视界多目标大屏选址计算引擎 tools/screen_opt.py（100分制体验+建筑美学全局寻优）",
+          "_metrics": {
+            "dist_med_m": 79.0,
+            "theta_med_deg": 13.5,
+            "theta_min_deg": 9.8,
+            "yaw_med_deg": 22.8,
+            "elev_med_deg": 9.4,
+            "offaxis_max_deg": 40.2,
+            "track_blocked_pct": 0.0,
+            "sun_angle_deg": 109.9,
+            "min_track_clear_m": 35.7,
+            "bottom_z_m": 18.8,
+            "top_z_m": 30.05,
+            "wgs84": {
+              "lat": 24.469461,
+              "lon": 54.604627,
+              "bottom_alt_m": 22.13
+            },
+            "serves_seat_pct": 33.3,
+            "serves_seat_samples": 69
+          }
+        }
+      ]
+    },
+    "YMC-NORTH": {
+      "name": "北看台（North）",
+      "candidates_evaluated": 2835,
+      "count_comparison": [
+        {
+          "screens": 1,
+          "score_100": 76.31
+        },
+        {
+          "screens": 2,
+          "score_100": 81.98
+        }
+      ],
+      "score_breakdown": {
+        "total": 81.98,
+        "s_leg": 77.7,
+        "s_occ": 74.2,
+        "s_erg": 86.2,
+        "s_sun": 92.4,
+        "s_aes": 100.0,
+        "tot_occ_pct": 3.31
+      },
+      "screens": [
+        {
+          "center": [
+            5.21,
+            888.88,
+            10.56
+          ],
+          "width_m": 18.0,
+          "height_m": 10.12,
+          "facing_azimuth_deg": 317.0,
+          "yearly": true,
+          "mount": "pole",
+          "double_sided": true,
+          "confidence": "推演布置",
+          "source": "看台视界多目标大屏选址计算引擎 tools/screen_opt.py（100分制体验+建筑美学全局寻优）",
+          "_metrics": {
+            "dist_med_m": 106.1,
+            "theta_med_deg": 7.8,
+            "theta_min_deg": 4.7,
+            "yaw_med_deg": 23.1,
+            "elev_med_deg": -0.3,
+            "offaxis_max_deg": 60.8,
+            "track_blocked_pct": 1.63,
+            "sun_angle_deg": 75.0,
+            "min_track_clear_m": 12.6,
+            "bottom_z_m": 5.5,
+            "top_z_m": 15.62,
+            "wgs84": {
+              "lat": 24.477995,
+              "lon": 54.605514,
+              "bottom_alt_m": 8.83
+            },
+            "serves_seat_pct": 49.2,
+            "serves_seat_samples": 156
+          }
+        },
+        {
+          "center": [
+            -24.73,
+            889.4,
+            11.12
+          ],
+          "width_m": 20.0,
+          "height_m": 11.25,
+          "facing_azimuth_deg": 53.0,
+          "yearly": true,
+          "mount": "pole",
+          "double_sided": true,
+          "confidence": "推演布置",
+          "source": "看台视界多目标大屏选址计算引擎 tools/screen_opt.py（100分制体验+建筑美学全局寻优）",
+          "_metrics": {
+            "dist_med_m": 102.8,
+            "theta_med_deg": 8.8,
+            "theta_min_deg": 5.1,
+            "yaw_med_deg": 22.9,
+            "elev_med_deg": -0.1,
+            "offaxis_max_deg": 62.5,
+            "track_blocked_pct": 1.69,
+            "sun_angle_deg": 171.0,
+            "min_track_clear_m": 15.8,
+            "bottom_z_m": 5.5,
+            "top_z_m": 16.75,
+            "wgs84": {
+              "lat": 24.478,
+              "lon": 54.605219,
+              "bottom_alt_m": 8.83
+            },
+            "serves_seat_pct": 50.8,
+            "serves_seat_samples": 150
+          }
+        }
+      ]
+    },
+    "YMC-WEST": {
+      "name": "西看台（West）",
+      "candidates_evaluated": 1982,
+      "count_comparison": [
+        {
+          "screens": 1,
+          "score_100": 78.89
+        },
+        {
+          "screens": 2,
+          "score_100": 86.43
+        },
+        {
+          "screens": 3,
+          "score_100": 84.93
+        }
+      ],
+      "score_breakdown": {
+        "total": 86.43,
+        "s_leg": 90.6,
+        "s_occ": 73.9,
+        "s_erg": 90.6,
+        "s_sun": 86.7,
+        "s_aes": 99.0,
+        "tot_occ_pct": 3.36
+      },
+      "screens": [
+        {
+          "center": [
+            -317.49,
+            -74.35,
+            11.12
+          ],
+          "width_m": 20.0,
+          "height_m": 11.25,
+          "facing_azimuth_deg": 289.8,
+          "yearly": true,
+          "mount": "pole",
+          "double_sided": false,
+          "confidence": "推演布置",
+          "source": "看台视界多目标大屏选址计算引擎 tools/screen_opt.py（100分制体验+建筑美学全局寻优）",
+          "_metrics": {
+            "dist_med_m": 94.8,
+            "theta_med_deg": 11.4,
+            "theta_min_deg": 7.7,
+            "yaw_med_deg": 19.4,
+            "elev_med_deg": -0.5,
+            "offaxis_max_deg": 40.5,
+            "track_blocked_pct": 1.47,
+            "sun_angle_deg": 47.8,
+            "min_track_clear_m": 16.7,
+            "bottom_z_m": 5.5,
+            "top_z_m": 16.75,
+            "wgs84": {
+              "lat": 24.469299,
+              "lon": 54.602331,
+              "bottom_alt_m": 8.83
+            },
+            "serves_seat_pct": 46.3,
+            "serves_seat_samples": 97
+          }
+        },
+        {
+          "center": [
+            -295.88,
+            -185.6,
+            11.12
+          ],
+          "width_m": 20.0,
+          "height_m": 11.25,
+          "facing_azimuth_deg": 270.0,
+          "yearly": true,
+          "mount": "pole",
+          "double_sided": false,
+          "confidence": "推演布置",
+          "source": "看台视界多目标大屏选址计算引擎 tools/screen_opt.py（100分制体验+建筑美学全局寻优）",
+          "_metrics": {
+            "dist_med_m": 119.1,
+            "theta_med_deg": 9.0,
+            "theta_min_deg": 6.6,
+            "yaw_med_deg": 17.0,
+            "elev_med_deg": -0.3,
+            "offaxis_max_deg": 45.3,
+            "track_blocked_pct": 1.88,
+            "sun_angle_deg": 28.0,
+            "min_track_clear_m": 13.2,
+            "bottom_z_m": 5.5,
+            "top_z_m": 16.75,
+            "wgs84": {
+              "lat": 24.468294,
+              "lon": 54.602544,
+              "bottom_alt_m": 8.83
+            },
+            "serves_seat_pct": 53.7,
+            "serves_seat_samples": 110
+          }
+        }
+      ]
+    },
+    "YMC-MARINA": {
+      "name": "码头看台（Marina）",
+      "candidates_evaluated": 871,
+      "count_comparison": [
+        {
+          "screens": 1,
+          "score_100": 78.94
+        },
+        {
+          "screens": 2,
+          "score_100": 83.62
+        },
+        {
+          "screens": 3,
+          "score_100": 83.7
+        }
+      ],
+      "score_breakdown": {
+        "total": 83.7,
+        "s_leg": 98.8,
+        "s_occ": 59.5,
+        "s_erg": 92.8,
+        "s_sun": 73.9,
+        "s_aes": 100.0,
+        "tot_occ_pct": 5.77
+      },
+      "screens": [
+        {
+          "center": [
+            -158.68,
+            -408.9,
+            10.56
+          ],
+          "width_m": 18.0,
+          "height_m": 10.12,
+          "facing_azimuth_deg": 218.9,
+          "yearly": true,
+          "mount": "pole",
+          "double_sided": false,
+          "confidence": "推演布置",
+          "source": "看台视界多目标大屏选址计算引擎 tools/screen_opt.py（100分制体验+建筑美学全局寻优）",
+          "_metrics": {
+            "dist_med_m": 71.1,
+            "theta_med_deg": 14.0,
+            "theta_min_deg": 8.7,
+            "yaw_med_deg": 15.8,
+            "elev_med_deg": -3.1,
+            "offaxis_max_deg": 44.2,
+            "track_blocked_pct": 2.73,
+            "sun_angle_deg": 23.1,
+            "min_track_clear_m": 24.1,
+            "bottom_z_m": 5.5,
+            "top_z_m": 15.62,
+            "wgs84": {
+              "lat": 24.466278,
+              "lon": 54.603898,
+              "bottom_alt_m": 8.83
+            },
+            "serves_seat_pct": 32.5,
+            "serves_seat_samples": 24
+          }
+        },
+        {
+          "center": [
+            -39.99,
+            -476.66,
+            10.56
+          ],
+          "width_m": 18.0,
+          "height_m": 10.12,
+          "facing_azimuth_deg": 238.9,
+          "yearly": true,
+          "mount": "pole",
+          "double_sided": false,
+          "confidence": "推演布置",
+          "source": "看台视界多目标大屏选址计算引擎 tools/screen_opt.py（100分制体验+建筑美学全局寻优）",
+          "_metrics": {
+            "dist_med_m": 93.0,
+            "theta_med_deg": 10.6,
+            "theta_min_deg": 9.0,
+            "yaw_med_deg": 14.7,
+            "elev_med_deg": -2.1,
+            "offaxis_max_deg": 34.9,
+            "track_blocked_pct": 2.15,
+            "sun_angle_deg": 3.1,
+            "min_track_clear_m": 33.6,
+            "bottom_z_m": 5.5,
+            "top_z_m": 15.62,
+            "wgs84": {
+              "lat": 24.465667,
+              "lon": 54.605069,
+              "bottom_alt_m": 8.83
+            },
+            "serves_seat_pct": 38.9,
+            "serves_seat_samples": 21
+          }
+        },
+        {
+          "center": [
+            12.76,
+            -535.46,
+            10.56
+          ],
+          "width_m": 18.0,
+          "height_m": 10.12,
+          "facing_azimuth_deg": 218.9,
+          "yearly": true,
+          "mount": "pole",
+          "double_sided": false,
+          "confidence": "推演布置",
+          "source": "看台视界多目标大屏选址计算引擎 tools/screen_opt.py（100分制体验+建筑美学全局寻优）",
+          "_metrics": {
+            "dist_med_m": 77.9,
+            "theta_med_deg": 12.8,
+            "theta_min_deg": 10.1,
+            "yaw_med_deg": 12.5,
+            "elev_med_deg": -2.2,
+            "offaxis_max_deg": 33.0,
+            "track_blocked_pct": 0.88,
+            "sun_angle_deg": 23.1,
+            "min_track_clear_m": 15.7,
+            "bottom_z_m": 5.5,
+            "top_z_m": 15.62,
+            "wgs84": {
+              "lat": 24.465136,
+              "lon": 54.605589,
+              "bottom_alt_m": 8.83
+            },
+            "serves_seat_pct": 28.6,
+            "serves_seat_samples": 18
+          }
+        }
+      ]
+    },
+    "YMC-SOUTH": {
+      "name": "南看台（South）",
+      "candidates_evaluated": 1298,
+      "count_comparison": [
+        {
+          "screens": 1,
+          "score_100": 86.37
+        },
+        {
+          "screens": 2,
+          "score_100": 93.18
+        }
+      ],
+      "score_breakdown": {
+        "total": 93.18,
+        "s_leg": 97.7,
+        "s_occ": 87.3,
+        "s_erg": 98.5,
+        "s_sun": 87.2,
+        "s_aes": 100.0,
+        "tot_occ_pct": 1.51
+      },
+      "screens": [
+        {
+          "center": [
+            266.9,
+            -648.57,
+            11.12
+          ],
+          "width_m": 20.0,
+          "height_m": 11.25,
+          "facing_azimuth_deg": 203.9,
+          "yearly": true,
+          "mount": "pole",
+          "double_sided": false,
+          "confidence": "推演布置",
+          "source": "看台视界多目标大屏选址计算引擎 tools/screen_opt.py（100分制体验+建筑美学全局寻优）",
+          "_metrics": {
+            "dist_med_m": 112.9,
+            "theta_med_deg": 9.8,
+            "theta_min_deg": 8.2,
+            "yaw_med_deg": 16.7,
+            "elev_med_deg": -0.3,
+            "offaxis_max_deg": 28.8,
+            "track_blocked_pct": 0.96,
+            "sun_angle_deg": 38.1,
+            "min_track_clear_m": 44.1,
+            "bottom_z_m": 5.5,
+            "top_z_m": 16.75,
+            "wgs84": {
+              "lat": 24.464115,
+              "lon": 54.608096,
+              "bottom_alt_m": 8.83
+            },
+            "serves_seat_pct": 52.3,
+            "serves_seat_samples": 42
+          }
+        },
+        {
+          "center": [
+            376.65,
+            -701.86,
+            11.12
+          ],
+          "width_m": 20.0,
+          "height_m": 11.25,
+          "facing_azimuth_deg": 203.9,
+          "yearly": true,
+          "mount": "pole",
+          "double_sided": false,
+          "confidence": "推演布置",
+          "source": "看台视界多目标大屏选址计算引擎 tools/screen_opt.py（100分制体验+建筑美学全局寻优）",
+          "_metrics": {
+            "dist_med_m": 107.2,
+            "theta_med_deg": 10.3,
+            "theta_min_deg": 8.8,
+            "yaw_med_deg": 14.2,
+            "elev_med_deg": -0.3,
+            "offaxis_max_deg": 25.9,
+            "track_blocked_pct": 0.54,
+            "sun_angle_deg": 38.1,
+            "min_track_clear_m": 16.4,
+            "bottom_z_m": 5.5,
+            "top_z_m": 16.75,
+            "wgs84": {
+              "lat": 24.463633,
+              "lon": 54.609178,
+              "bottom_alt_m": 8.83
+            },
+            "serves_seat_pct": 47.7,
+            "serves_seat_samples": 30
+          }
+        }
+      ]
+    },
+    "YMC-NSTRAIGHT": {
+      "name": "北直道看台（North Straight）",
+      "candidates_evaluated": 2139,
+      "count_comparison": [
+        {
+          "screens": 1,
+          "score_100": 87.43
+        },
+        {
+          "screens": 2,
+          "score_100": 95.08
+        }
+      ],
+      "score_breakdown": {
+        "total": 95.08,
+        "s_leg": 96.6,
+        "s_occ": 97.2,
+        "s_erg": 97.9,
+        "s_sun": 92.2,
+        "s_aes": 100.0,
+        "tot_occ_pct": 0.32
+      },
+      "screens": [
+        {
+          "center": [
+            -28.97,
+            776.48,
+            11.12
+          ],
+          "width_m": 20.0,
+          "height_m": 11.25,
+          "facing_azimuth_deg": 288.7,
+          "yearly": true,
+          "mount": "pole",
+          "double_sided": false,
+          "confidence": "推演布置",
+          "source": "看台视界多目标大屏选址计算引擎 tools/screen_opt.py（100分制体验+建筑美学全局寻优）",
+          "_metrics": {
+            "dist_med_m": 106.3,
+            "theta_med_deg": 10.5,
+            "theta_min_deg": 8.2,
+            "yaw_med_deg": 14.4,
+            "elev_med_deg": 2.5,
+            "offaxis_max_deg": 32.6,
+            "track_blocked_pct": 0.0,
+            "sun_angle_deg": 46.7,
+            "min_track_clear_m": 46.2,
+            "bottom_z_m": 5.5,
+            "top_z_m": 16.75,
+            "wgs84": {
+              "lat": 24.47698,
+              "lon": 54.605177,
+              "bottom_alt_m": 8.83
+            },
+            "serves_seat_pct": 49.3,
+            "serves_seat_samples": 60
+          }
+        },
+        {
+          "center": [
+            -59.13,
+            657.45,
+            11.12
+          ],
+          "width_m": 20.0,
+          "height_m": 11.25,
+          "facing_azimuth_deg": 288.7,
+          "yearly": true,
+          "mount": "pole",
+          "double_sided": false,
+          "confidence": "推演布置",
+          "source": "看台视界多目标大屏选址计算引擎 tools/screen_opt.py（100分制体验+建筑美学全局寻优）",
+          "_metrics": {
+            "dist_med_m": 115.9,
+            "theta_med_deg": 9.6,
+            "theta_min_deg": 7.9,
+            "yaw_med_deg": 15.3,
+            "elev_med_deg": 2.3,
+            "offaxis_max_deg": 29.1,
+            "track_blocked_pct": 0.32,
+            "sun_angle_deg": 46.7,
+            "min_track_clear_m": 55.0,
+            "bottom_z_m": 5.5,
+            "top_z_m": 16.75,
+            "wgs84": {
+              "lat": 24.475906,
+              "lon": 54.60488,
+              "bottom_alt_m": 8.83
+            },
+            "serves_seat_pct": 50.7,
+            "serves_seat_samples": 48
+          }
+        }
+      ]
+    },
+    "YMC-WSTRAIGHT": {
+      "name": "西直道看台（West Straight）",
+      "candidates_evaluated": 1872,
+      "count_comparison": [
+        {
+          "screens": 1,
+          "score_100": 91.33
+        },
+        {
+          "screens": 2,
+          "score_100": 93.08
+        }
+      ],
+      "score_breakdown": {
+        "total": 93.08,
+        "s_leg": 99.1,
+        "s_occ": 81.4,
+        "s_erg": 99.6,
+        "s_sun": 92.1,
+        "s_aes": 100.0,
+        "tot_occ_pct": 2.28
+      },
+      "screens": [
+        {
+          "center": [
+            -255.28,
+            77.53,
+            10.56
+          ],
+          "width_m": 18.0,
+          "height_m": 10.12,
+          "facing_azimuth_deg": 288.5,
+          "yearly": true,
+          "mount": "pole",
+          "double_sided": false,
+          "confidence": "推演布置",
+          "source": "看台视界多目标大屏选址计算引擎 tools/screen_opt.py（100分制体验+建筑美学全局寻优）",
+          "_metrics": {
+            "dist_med_m": 100.0,
+            "theta_med_deg": 10.1,
+            "theta_min_deg": 8.6,
+            "yaw_med_deg": 8.2,
+            "elev_med_deg": 2.1,
+            "offaxis_max_deg": 23.4,
+            "track_blocked_pct": 0.91,
+            "sun_angle_deg": 46.5,
+            "min_track_clear_m": 52.1,
+            "bottom_z_m": 5.5,
+            "top_z_m": 15.62,
+            "wgs84": {
+              "lat": 24.47067,
+              "lon": 54.602945,
+              "bottom_alt_m": 8.83
+            },
+            "serves_seat_pct": 53.5,
+            "serves_seat_samples": 27
+          }
+        },
+        {
+          "center": [
+            -279.77,
+            -8.85,
+            11.12
+          ],
+          "width_m": 20.0,
+          "height_m": 11.25,
+          "facing_azimuth_deg": 288.5,
+          "yearly": true,
+          "mount": "pole",
+          "double_sided": false,
+          "confidence": "推演布置",
+          "source": "看台视界多目标大屏选址计算引擎 tools/screen_opt.py（100分制体验+建筑美学全局寻优）",
+          "_metrics": {
+            "dist_med_m": 105.4,
+            "theta_med_deg": 10.5,
+            "theta_min_deg": 9.0,
+            "yaw_med_deg": 12.9,
+            "elev_med_deg": 2.3,
+            "offaxis_max_deg": 24.1,
+            "track_blocked_pct": 1.37,
+            "sun_angle_deg": 46.5,
+            "min_track_clear_m": 15.3,
+            "bottom_z_m": 5.5,
+            "top_z_m": 16.75,
+            "wgs84": {
+              "lat": 24.46989,
+              "lon": 54.602703,
+              "bottom_alt_m": 8.83
+            },
+            "serves_seat_pct": 46.5,
+            "serves_seat_samples": 27
+          }
+        }
+      ]
+    }
+  }
+}
